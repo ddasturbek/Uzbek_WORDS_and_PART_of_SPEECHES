@@ -3782,6 +3782,7 @@ akustik	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 alʼamon	R5_wordlist_pos	ot	undov	manba: paper/dtai2024/uzbek_words.csv
 alagʻ	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 alagʻda	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+alalxusus	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 alamangiz	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 alamdiyda	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 alamdor	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -3790,9 +3791,12 @@ alamnok	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 alamzada	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 alangali	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 alayno	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+albat	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 aldamchi	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 algʻov-dalgʻov	R5_wordlist_pos	taqlid	ot|taqlid	manba: paper/dtai2024/uzbek_words.csv
 algebraik	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+alhazar	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
+alhol	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 alish	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 alkogol	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 allanecha	R5_wordlist_pos	ot|olmosh	olmosh	manba: paper/dtai2024/uzbek_words.csv
@@ -3915,6 +3919,9 @@ ashraf	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 asil	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 asimmetrik	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 aslahali	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+aslan	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
+asli	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
+aslida	R5_wordlist_pos	ot|modal	modal	manba: paper/dtai2024/uzbek_words.csv
 asliy	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 aslo	R5_wordlist_pos	ot|yuklama|modal	yuklama|modal	manba: paper/dtai2024/uzbek_words.csv
 asno	R5_wordlist_pos	ot	ot|komakchi	manba: paper/dtai2024/uzbek_words.csv
@@ -3924,6 +3931,7 @@ asosli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 asossiz	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 asov	R5_wordlist_pos	ot|sifat	sifat	manba: paper/dtai2024/uzbek_words.csv
 asriy	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+assalom	R5_wordlist_pos	ot	ot|modal	manba: paper/dtai2024/uzbek_words.csv
 asta	R5_wordlist_pos	ot|ravish	ravish	manba: paper/dtai2024/uzbek_words.csv
 astagʻfirullo	R5_wordlist_pos	ot	undov	manba: paper/dtai2024/uzbek_words.csv
 astarlik	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -3995,6 +4003,7 @@ aymoq	R5_wordlist_pos	ot	ot|fe'l	manba: paper/dtai2024/uzbek_words.csv
 aymoqi	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ayni	R5_wordlist_pos	ot	olmosh|yuklama	manba: paper/dtai2024/uzbek_words.csv
 aynimachi	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
+ayniqsa	R5_wordlist_pos	ot|modal	modal	manba: paper/dtai2024/uzbek_words.csv
 ayo	R5_wordlist_pos	ot	undov	manba: paper/dtai2024/uzbek_words.csv
 ayolmand	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ayon	R5_wordlist_pos	ot|ravish	sifat|ravish	manba: paper/dtai2024/uzbek_words.csv
@@ -4108,6 +4117,7 @@ banoras	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 baobroʻ	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 baqadrihol	R5_wordlist_pos	ot	ot|ravish	manba: paper/dtai2024/uzbek_words.csv
 baqamti	R5_wordlist_pos	ot|ravish	sifat|ravish	manba: paper/dtai2024/uzbek_words.csv
+baqavli	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 barabanli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 barahna	R5_wordlist_pos	ot	sifat|ravish	manba: paper/dtai2024/uzbek_words.csv
 barakali	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -4390,6 +4400,8 @@ bilinarli	R5_wordlist_pos	ot	sifat|ravish	manba: paper/dtai2024/uzbek_words.csv
 bilittifoq	R5_wordlist_pos	ot|ravish	ravish	manba: paper/dtai2024/uzbek_words.csv
 billa	R5_wordlist_pos	ot	ravish	manba: paper/dtai2024/uzbek_words.csv
 billion	R5_wordlist_pos	ot	son	manba: paper/dtai2024/uzbek_words.csv
+billo	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
+billoh	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 bilqillama	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 binar	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 binobarin	R5_wordlist_pos	ot	boglovchi	manba: paper/dtai2024/uzbek_words.csv
@@ -4437,7 +4449,7 @@ bittalab	R5_wordlist_pos	ot|ravish	ravish	manba: paper/dtai2024/uzbek_words.csv
 biyday	R5_wordlist_pos	ot	sifat|ravish	manba: paper/dtai2024/uzbek_words.csv
 biyron	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 bizildoq	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
-bo	R5_wordlist_pos	ot	undov	manba: paper/dtai2024/uzbek_words.csv
+bo	R5_wordlist_pos	ot	modal|undov	manba: paper/dtai2024/uzbek_words.csv
 boʻ	R5_wordlist_pos	ot	undov	manba: paper/dtai2024/uzbek_words.csv
 boʻgʻiq	R5_wordlist_pos	ot|sifat	sifat	manba: paper/dtai2024/uzbek_words.csv
 boʻgʻma	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -4629,6 +4641,7 @@ chalgʻit	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 chalishoyoq	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 chalkash	R5_wordlist_pos	ot|sifat	sifat	manba: paper/dtai2024/uzbek_words.csv
 chalp	R5_wordlist_pos	ot	taqlid	manba: paper/dtai2024/uzbek_words.csv
+chama	R5_wordlist_pos	ot	ot|modal	manba: paper/dtai2024/uzbek_words.csv
 chamali	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 chamasida	R5_wordlist_pos	ot	ot|ravish	manba: paper/dtai2024/uzbek_words.csv
 chamasidagi	R5_wordlist_pos	ot	ot|ravish	manba: paper/dtai2024/uzbek_words.csv
@@ -4745,6 +4758,7 @@ choʻzmoq	R5_wordlist_pos	ot|fe'l	fe'l	manba: paper/dtai2024/uzbek_words.csv
 chochiq	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 chodirxayol	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 chogʻ	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
+chogʻi	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 chogʻishtirma	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 chogʻlanmoq	R5_wordlist_pos	ot|fe'l	fe'l	manba: paper/dtai2024/uzbek_words.csv
 chogʻli	R5_wordlist_pos	ot|komakchi	sifat|komakchi	manba: paper/dtai2024/uzbek_words.csv
@@ -4908,7 +4922,7 @@ eshkakli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 eshma	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 eshmoq	R5_wordlist_pos	ot|fe'l	fe'l	manba: paper/dtai2024/uzbek_words.csv
 esirikmoq	R5_wordlist_pos	ot	fe'l	manba: paper/dtai2024/uzbek_words.csv
-esiz	R5_wordlist_pos	ot	undov	manba: paper/dtai2024/uzbek_words.csv
+esiz	R5_wordlist_pos	ot	modal|undov	manba: paper/dtai2024/uzbek_words.csv
 esizgina	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 esizki	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 eski	R5_wordlist_pos	ot|sifat	sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -5112,6 +5126,7 @@ gʻiyq	R5_wordlist_pos	ot	taqlid	manba: paper/dtai2024/uzbek_words.csv
 gʻiyt	R5_wordlist_pos	ot	taqlid	manba: paper/dtai2024/uzbek_words.csv
 gʻiz	R5_wordlist_pos	ot	taqlid	manba: paper/dtai2024/uzbek_words.csv
 gʻofil	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+gʻolibo	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 gʻolibona	R5_wordlist_pos	ot	ravish	manba: paper/dtai2024/uzbek_words.csv
 gʻovur-gʻuvur	R5_wordlist_pos	taqlid	ot|taqlid	manba: paper/dtai2024/uzbek_words.csv
 gʻoyali	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -5434,7 +5449,7 @@ ijtihodli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ijtimoiy	R5_wordlist_pos	ot|sifat	sifat	manba: paper/dtai2024/uzbek_words.csv
 ik	R5_wordlist_pos	ot	ot|taqlid	manba: paper/dtai2024/uzbek_words.csv
 ikkilamchi	R5_wordlist_pos	ot	sifat|ravish	manba: paper/dtai2024/uzbek_words.csv
-ikkinchidan	R5_wordlist_pos	ot	son	manba: paper/dtai2024/uzbek_words.csv
+ikkinchidan	R5_wordlist_pos	ot	son|modal	manba: paper/dtai2024/uzbek_words.csv
 ikkiqat	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ikkiqatlik	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 ikkita	R5_wordlist_pos	ot	son	manba: paper/dtai2024/uzbek_words.csv
@@ -5566,6 +5581,7 @@ ishli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ishonchliroq	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ishonchsiz	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ishonuvchan	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+ishqilib	R5_wordlist_pos	ot|modal	modal	manba: paper/dtai2024/uzbek_words.csv
 ishqiy	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ishqoriy	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 ishqorli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -6055,6 +6071,8 @@ korchalon	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 koreys	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 koshinkor	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 koshinli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+koshki	R5_wordlist_pos	ot|modal	modal	manba: paper/dtai2024/uzbek_words.csv
+koshkiydi	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 kosmetik	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 kosmik	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 kostyumlik	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -7102,6 +7120,7 @@ qaytadan	R5_wordlist_pos	ot|ravish	ravish	manba: paper/dtai2024/uzbek_words.csv
 qaytaga	R5_wordlist_pos	ot	ravish	manba: paper/dtai2024/uzbek_words.csv
 qaytanga	R5_wordlist_pos	ot	ravish	manba: paper/dtai2024/uzbek_words.csv
 qaytarma	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
+qaytayin	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 qaytmas	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 qazilma	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 qazishma	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -7222,6 +7241,7 @@ qoʻshtor	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 qoʻshtuyoqlilar	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 qoʻsqi	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 qoʻtonlab	R5_wordlist_pos	ot	son	manba: paper/dtai2024/uzbek_words.csv
+qoʻyingchi	R5_wordlist_pos	ot	ot|modal	manba: paper/dtai2024/uzbek_words.csv
 qoʻyli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 qoʻzgʻaluvchan	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 qoʻzili	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -7297,6 +7317,7 @@ qulaysiz	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 qulfloq	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 qulfloqlik	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 qullarcha	R5_wordlist_pos	ot|ravish	ravish	manba: paper/dtai2024/uzbek_words.csv
+qulluq	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 quloch	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 qulochkashlab	R5_wordlist_pos	ot|ravish	ravish	manba: paper/dtai2024/uzbek_words.csv
 quloqli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -7749,6 +7770,7 @@ shaydoyi	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 shayinli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 shaytonkelmas	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 sheʼriy	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+shekil	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 sherdil	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 sheroziy	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 shiddatkor	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -7849,6 +7871,7 @@ shovvoz	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 shoxdor	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 shoxli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 shoxsiz	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+shoyad	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 shponkali	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 shporli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 shtatsiz	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -8555,6 +8578,7 @@ valakisalang	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 valdirvasar	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 valdirvoqi	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 valentli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+vallohi	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 vangʻ	R5_wordlist_pos	ot	taqlid	manba: paper/dtai2024/uzbek_words.csv
 vanil	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 vaqtincha	R5_wordlist_pos	ot	ravish	manba: paper/dtai2024/uzbek_words.csv
@@ -8847,9 +8871,11 @@ yassi	R5_wordlist_pos	ot|sifat	sifat	manba: paper/dtai2024/uzbek_words.csv
 yaxlit	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 yaxna	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 yaxshi	R5_wordlist_pos	ot|sifat|modal	sifat|modal	manba: paper/dtai2024/uzbek_words.csv
-yaxshiki	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
+yaxshiki	R5_wordlist_pos	ot	sifat|modal	manba: paper/dtai2024/uzbek_words.csv
 yaxshilab	R5_wordlist_pos	ot	ravish	manba: paper/dtai2024/uzbek_words.csv
 yaxshilikcha	R5_wordlist_pos	ot|ravish	sifat|ravish	manba: paper/dtai2024/uzbek_words.csv
+yaxshisi	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
+yaxshiyam	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 yaydoq	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 yaydov	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 yayov	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
@@ -9137,6 +9163,7 @@ zomin	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 zoologik	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 zootexnik	R5_wordlist_pos	ot	ot|sifat	manba: paper/dtai2024/uzbek_words.csv
 zora	R5_wordlist_pos	ot	yuklama	manba: paper/dtai2024/uzbek_words.csv
+zotan	R5_wordlist_pos	ot	modal	manba: paper/dtai2024/uzbek_words.csv
 zotdor	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 zotli	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv
 zotsiz	R5_wordlist_pos	ot	sifat	manba: paper/dtai2024/uzbek_words.csv

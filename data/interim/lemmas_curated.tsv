@@ -1106,7 +1106,7 @@ alagʻda-jalagʻda	alag'da-jalag'da	sifat	0
 alagich	alagich	ot	0
 alak	alak	ot	1
 alakoʻylak	alako'ylak	ot	0
-alalxusus	alalxusus	ot	1
+alalxusus	alalxusus	modal	1
 alam	alam	ot	1
 alam-iztirob	alam-iztirob	ot	1
 alam-sitam	alam-sitam	ot	1
@@ -1164,7 +1164,7 @@ alban	alban	ot	1
 albanchalamoq	albanchalamoq	fe'l	1
 albaniya	albaniya	ot	0
 albanlar	albanlar	ot	1
-albat	albat	ot	1
+albat	albat	modal	1
 albatros	albatros	ot	1
 albatta	albatta	modal	1
 albert	albert	ot	0
@@ -1230,8 +1230,8 @@ algoritmlamoq	algoritmlamoq	fe'l	0
 alhadiy	alhadiy	ot	0
 alham	alham	ot	0
 alhamdulillox	alhamdulillox	ot	0
-alhazar	alhazar	ot	1
-alhol	alhol	ot	1
+alhazar	alhazar	modal	1
+alhol	alhol	modal	1
 ali	ali	ot	1
 aliabbos	aliabbos	ot	0
 aliahror	aliahror	ot	0
@@ -2599,13 +2599,12 @@ aslahalamoq	aslahalamoq	fe'l	1
 aslahali	aslahali	sifat	1
 aslahaxona	aslahaxona	ot	1
 aslam	aslam	ot	0
-aslan	aslan	ot	1
+aslan	aslan	modal	1
 aslaxa	aslaxa	ot	0
 aslbek	aslbek	ot	0
 aslhon	aslhon	ot	0
-asli	asli	ot	1
+asli	asli	modal	1
 aslida	aslida	modal	1
-aslida	aslida	ot	1
 asliddin	asliddin	ot	0
 aslina	aslina	ot	0
 asliy	asliy	sifat	1
@@ -2691,6 +2690,7 @@ asrora	asrora	ot	0
 asrorali	asrorali	ot	0
 asrorqul	asrorqul	ot	0
 assabur	assabur	ot	0
+assalom	assalom	modal	1
 assalom	assalom	ot	1
 assalomu	assalomu	ot	0
 assambleya	assambleya	ot	1
@@ -3250,7 +3250,6 @@ aynimachi	aynimachi	ot	1
 aynimachi	aynimachi	sifat	1
 aynimoq	aynimoq	fe'l	1
 ayniqsa	ayniqsa	modal	1
-ayniqsa	ayniqsa	ot	1
 aynit	aynit	ot	0
 ayniya	ayniya	ot	0
 ayniyat	ayniyat	ot	1
@@ -4054,7 +4053,7 @@ baqara	baqara	ot	1
 baqasalla	baqasalla	ot	1
 baqaterak	baqaterak	ot	1
 baqatoʻn	baqato'n	ot	1
-baqavli	baqavli	ot	1
+baqavli	baqavli	modal	1
 baqay	baqay	ot	1
 baqayaproq	baqayaproq	ot	1
 baqbaqa	baqbaqa	ot	1
@@ -5849,8 +5848,8 @@ billboard	billboard	ot	0
 billiard	billiard	ot	1
 billiardxona	billiardxona	ot	1
 billion	billion	son	1
-billo	billo	ot	1
-billoh	billoh	ot	1
+billo	billo	modal	1
+billoh	billoh	modal	1
 billoyi	billoyi	ot	0
 billur	billur	ot	1
 billura	billura	ot	0
@@ -6202,6 +6201,7 @@ bluza	bluza	ot	1
 bluzka	bluzka	ot	1
 bmt	bmt	ot	0
 bmttd	bmttd	ot	0
+bo	bo	modal	1
 bo	bo	undov	1
 boʻ	bo'	undov	1
 boʻdana	bo'dana	ot	1
@@ -8554,6 +8554,7 @@ chalqaymoq	chalqaymoq	fe'l	1
 chalqaytirmoq	chalqaytirmoq	fe'l	1
 chalqimoq	chalqimoq	fe'l	1
 chalqitmoq	chalqitmoq	fe'l	1
+chama	chama	modal	1
 chama	chama	ot	1
 chamadon	chamadon	ot	1
 chamalamoq	chamalamoq	fe'l	1
@@ -9744,7 +9745,7 @@ chodirxayol	chodirxayol	ot	1
 chodirxayol	chodirxayol	sifat	1
 chogʻ	chog'	ot	1
 chogʻ	chog'	sifat	1
-chogʻi	chog'i	ot	1
+chogʻi	chog'i	modal	1
 chogʻilmoq	chog'ilmoq	fe'l	1
 chogʻir	chog'ir	ot	1
 chogʻishtirma	chog'ishtirma	sifat	1
@@ -13605,6 +13606,7 @@ esirgal	esirgal	ot	0
 esirgan	esirgan	ot	0
 esirgap	esirgap	ot	0
 esirikmoq	esirikmoq	fe'l	1
+esiz	esiz	modal	1
 esiz	esiz	undov	1
 esizgina	esizgina	sifat	1
 esizki	esizki	sifat	1
@@ -15447,7 +15449,7 @@ gʻolibiyat	g'olibiyat	ot	1
 gʻolibjon	g'olibjon	ot	0
 gʻolibkor	g'olibkor	ot	1
 gʻoliblik	g'oliblik	ot	1
-gʻolibo	g'olibo	ot	1
+gʻolibo	g'olibo	modal	1
 gʻolibona	g'olibona	ravish	1
 gʻolibsho	g'olibsho	ot	0
 gʻoliya	g'oliya	ot	0
@@ -19354,6 +19356,7 @@ ikkilanmoq	ikkilanmoq	fe'l	1
 ikkilantirmoq	ikkilantirmoq	fe'l	1
 ikkilik	ikkilik	ot	1
 ikkinchi	ikkinchi	son	1
+ikkinchidan	ikkinchidan	modal	1
 ikkinchidan	ikkinchidan	son	1
 ikkioʻylilar	ikkio'ylilar	ot	0
 ikkiovora	ikkiovora	ot	0
@@ -20369,7 +20372,6 @@ ishqashmoq	ishqashmoq	fe'l	1
 ishqiboz	ishqiboz	ot	1
 ishqibozlik	ishqibozlik	ot	1
 ishqilib	ishqilib	modal	1
-ishqilib	ishqilib	ot	1
 ishqirmoq	ishqirmoq	fe'l	1
 ishqirtmoq	ishqirtmoq	fe'l	1
 ishqivoz	ishqivoz	ot	0
@@ -25304,8 +25306,7 @@ koshinlamoq	koshinlamoq	fe'l	1
 koshinli	koshinli	sifat	1
 koshinpaz	koshinpaz	ot	1
 koshki	koshki	modal	1
-koshki	koshki	ot	1
-koshkiydi	koshkiydi	ot	1
+koshkiydi	koshkiydi	modal	1
 koshona	koshona	ot	1
 kosib	kosib	ot	1
 kosibchilik	kosibchilik	ot	1
@@ -40997,7 +40998,7 @@ qaytarmoq	qaytarmoq	fe'l	1
 qaytartirmoq	qaytartirmoq	fe'l	1
 qaytaruvchi	qaytaruvchi	ot	1
 qaytasan	qaytasan	ot	1
-qaytayin	qaytayin	ot	1
+qaytayin	qaytayin	modal	1
 qaytgan	qaytgan	ot	0
 qaytilmoq	qaytilmoq	fe'l	1
 qaytim	qaytim	ot	1
@@ -42034,6 +42035,7 @@ qoʻydiqul	qo'ydiqul	ot	0
 qoʻydirmoq	qo'ydirmoq	fe'l	1
 qoʻydirtirmoq	qo'ydirtirmoq	fe'l	1
 qoʻyilmoq	qo'yilmoq	fe'l	1
+qoʻyingchi	qo'yingchi	modal	1
 qoʻyingchi	qo'yingchi	ot	1
 qoʻyingqi	qo'yingqi	ot	0
 qoʻyish	qo'yish	ot	1
@@ -42842,7 +42844,7 @@ qulli	qulli	ot	0
 qulliboy	qulliboy	ot	0
 qullik	qullik	ot	1
 qullob	qullob	ot	1
-qulluq	qulluq	ot	1
+qulluq	qulluq	modal	1
 qulmamat	qulmamat	ot	0
 qulman	qulman	ot	0
 qulmat	qulmat	ot	0
@@ -47828,7 +47830,7 @@ shefliq	shefliq	ot	0
 shehnazar	shehnazar	ot	0
 shehroz	shehroz	ot	0
 shekel	shekel	ot	1
-shekil	shekil	ot	1
+shekil	shekil	modal	1
 shekilli	shekilli	modal	1
 shekmalik	shekmalik	ot	0
 shelen	shelen	ot	0
@@ -48905,7 +48907,7 @@ shoxrullo	shoxrullo	ot	0
 shoxrumon	shoxrumon	ot	0
 shoxsiz	shoxsiz	sifat	1
 shoyaʼqub	shoya'qub	ot	0
-shoyad	shoyad	ot	1
+shoyad	shoyad	modal	1
 shoyadbek	shoyadbek	ot	0
 shoyadxon	shoyadxon	ot	0
 shoyahmad	shoyahmad	ot	0
@@ -58019,7 +58021,7 @@ vallamat	vallamat	ot	1
 vallamatlik	vallamatlik	ot	1
 valletta	valletta	ot	0
 valley	valley	ot	0
-vallohi	vallohi	ot	1
+vallohi	vallohi	modal	1
 valomat	valomat	ot	0
 vals	vals	ot	1
 valter	valter	ot	0
@@ -61139,6 +61141,7 @@ yaxshibek	yaxshibek	ot	0
 yaxshiberdi	yaxshiberdi	ot	0
 yaxshigul	yaxshigul	ot	0
 yaxshikeldi	yaxshikeldi	ot	0
+yaxshiki	yaxshiki	modal	1
 yaxshiki	yaxshiki	sifat	1
 yaxshilab	yaxshilab	ravish	1
 yaxshilamoq	yaxshilamoq	fe'l	1
@@ -61161,11 +61164,11 @@ yaxshinor	yaxshinor	ot	0
 yaxshiqiz	yaxshiqiz	ot	0
 yaxshiqul	yaxshiqul	ot	0
 yaxshiroq	yaxshiroq	sifat	0
-yaxshisi	yaxshisi	ot	1
+yaxshisi	yaxshisi	modal	1
 yaxshisoat	yaxshisoat	ot	0
 yaxshitoy	yaxshitoy	ot	0
 yaxshiulla	yaxshiulla	ot	0
-yaxshiyam	yaxshiyam	ot	1
+yaxshiyam	yaxshiyam	modal	1
 yaxtak	yaxtak	ot	1
 yaxtakcha	yaxtakcha	ot	0
 yaxu	yaxu	ot	0
@@ -63884,7 +63887,7 @@ zormonda	zormonda	ot	1
 zormuhammad	zormuhammad	ot	0
 zorxol	zorxol	ot	0
 zot	zot	ot	1
-zotan	zotan	ot	1
+zotan	zotan	modal	1
 zotdor	zotdor	sifat	1
 zotiljam	zotiljam	ot	1
 zotirriya	zotirriya	ot	0

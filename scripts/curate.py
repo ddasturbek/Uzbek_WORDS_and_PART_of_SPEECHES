@@ -4,7 +4,7 @@
 Kirish:  data/interim/lemmas_clean.tsv      (1-bosqich natijasi, scripts/clean.py)
          paper/dtai2024/uzbek_words.csv     (maqoladagi so'zlar ro'yxati: so'z turkumlari va soha belgilari bilan)
          data/curation/closed_classes.tsv   (yopiq turkumlar: qo'lda tuzilgan, eng yuqori ustuvorlik)
-Chiqish: data/processed/lemmas.tsv          (yakuniy baza)
+Chiqish: data/interim/lemmas_curated.tsv    (3-bosqich scripts/enrich.py uchun kirish)
          reports/curation_log.tsv           (har bir o'zgarish: lemma, qoida, avvalgi va yangi turkumlar)
          reports/curation_summary.md        (umumiy statistika)
          review/curation_review.tsv         (tilshunos ko'rib chiqishi kerak bo'lgan yozuvlar)
@@ -46,6 +46,7 @@ WORDLIST_POS = {
     "Olmosh": "olmosh", "Bog‘lovchi": "boglovchi", "Ko‘makchi": "komakchi",
     "Yuklama": "yuklama", "Modal": "modal", "Modal so‘z": "modal", "Taqlid": "taqlid",
     "Taqlid so‘z": "taqlid", "Undov": "undov", "Undov so‘z": "undov",
+    "Modal so‘zlar": "modal",
 }
 IGNORED_LABELS = {"Yordamchi so‘z"}
 
@@ -219,7 +220,7 @@ def review_flags(w: str, pos: set[str], in_wl: bool) -> list[str]:
 
 
 def write_outputs(lex, before, wl, log, out_root: Path) -> dict:
-    for d in ("data/processed", "reports", "review"):
+    for d in ("data/interim", "reports", "review"):
         (out_root / d).mkdir(parents=True, exist_ok=True)
 
     rows = []
@@ -228,7 +229,7 @@ def write_outputs(lex, before, wl, log, out_root: Path) -> dict:
         for p in poses:
             rows.append((official, w, p, "1" if w in wl else "0"))
     rows.sort(key=lambda r: (r[1], r[0], r[2]))
-    with (out_root / "data/processed/lemmas.tsv").open("w", encoding="utf-8", newline="") as fh:
+    with (out_root / "data/interim/lemmas_curated.tsv").open("w", encoding="utf-8", newline="") as fh:
         fh.write("lemma\tlemma_ascii\tpos\tin_wordlist\n")
         for r in rows:
             fh.write("\t".join(r) + "\n")
