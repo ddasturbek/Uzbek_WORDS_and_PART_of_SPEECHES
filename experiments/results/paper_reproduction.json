@@ -1,0 +1,181 @@
+{
+  "data": {
+    "source": "paper/dtai2024/uzbek_words.csv",
+    "rows_with_pos": 62409,
+    "train": 49927,
+    "test": 12482,
+    "split": "train_test_split(test_size=0.2, random_state=40)",
+    "test_label_distribution": {
+      "Ot": 7244,
+      "Fe’l": 3474,
+      "Sifat": 1422,
+      "Ravish": 155,
+      "Taqlid": 61,
+      "Olmosh": 51,
+      "Son": 31,
+      "Undov": 18,
+      "Ko‘makchi": 9,
+      "Bog‘lovchi": 9,
+      "Modal": 7,
+      "Yuklama": 1
+    },
+    "test_words_without_any_countvectorizer_feature": 0.8817
+  },
+  "results": {
+    "paper_setup": {
+      "Majority baseline": {
+        "accuracy": 0.5804,
+        "macro_f1": 0.0612,
+        "weighted_f1": 0.4262
+      },
+      "Naive Bayes": {
+        "accuracy": 0.5971,
+        "macro_f1": 0.0777,
+        "weighted_f1": 0.4716,
+        "predicted_as_majority": 0.9685,
+        "paper_reported_accuracy": 59.67,
+        "seconds": 0.1
+      },
+      "KNN": {
+        "accuracy": 0.5841,
+        "macro_f1": 0.0694,
+        "weighted_f1": 0.4537,
+        "predicted_as_majority": 0.9688,
+        "paper_reported_accuracy": 58.38,
+        "seconds": 21.0
+      },
+      "SVM": {
+        "accuracy": 0.595,
+        "macro_f1": 0.0823,
+        "weighted_f1": 0.4747,
+        "predicted_as_majority": 0.9587,
+        "paper_reported_accuracy": 59.53,
+        "seconds": 26.7
+      },
+      "Decision Tree": {
+        "accuracy": 0.5946,
+        "macro_f1": 0.0951,
+        "weighted_f1": 0.476,
+        "predicted_as_majority": 0.9557,
+        "paper_reported_accuracy": 59.53,
+        "seconds": 0.6
+      },
+      "Random Forest": {
+        "accuracy": 0.5945,
+        "macro_f1": 0.0857,
+        "weighted_f1": 0.476,
+        "predicted_as_majority": 0.9552,
+        "paper_reported_accuracy": 59.45,
+        "seconds": 6.4
+      }
+    },
+    "char_ngram": {
+      "Char n-gram + Naive Bayes": {
+        "accuracy": 0.848,
+        "macro_f1": 0.3215,
+        "weighted_f1": 0.8412,
+        "seconds": 0.1
+      },
+      "Char n-gram + Logistic Regression": {
+        "accuracy": 0.8882,
+        "macro_f1": 0.4472,
+        "weighted_f1": 0.8815,
+        "seconds": 31.7
+      },
+      "Char n-gram + Linear SVM": {
+        "accuracy": 0.8907,
+        "macro_f1": 0.4294,
+        "weighted_f1": 0.8813,
+        "seconds": 2.0
+      },
+      "Char n-gram + Logistic Regression (balanced)": {
+        "accuracy": 0.8636,
+        "macro_f1": 0.4828,
+        "weighted_f1": 0.8707,
+        "seconds": 21.6
+      }
+    }
+  },
+  "best_char_model_per_class": {
+    "model": "Char n-gram + Logistic Regression (balanced)",
+    "report": {
+      "Bog‘lovchi": {
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1-score": 0.4,
+        "support": 9.0
+      },
+      "Fe’l": {
+        "precision": 0.9486,
+        "recall": 0.9672,
+        "f1-score": 0.9578,
+        "support": 3474.0
+      },
+      "Ko‘makchi": {
+        "precision": 0.1111,
+        "recall": 0.2222,
+        "f1-score": 0.1481,
+        "support": 9.0
+      },
+      "Modal": {
+        "precision": 0.1333,
+        "recall": 0.2857,
+        "f1-score": 0.1818,
+        "support": 7.0
+      },
+      "Olmosh": {
+        "precision": 0.6379,
+        "recall": 0.7255,
+        "f1-score": 0.6789,
+        "support": 51.0
+      },
+      "Ot": {
+        "precision": 0.9374,
+        "recall": 0.8552,
+        "f1-score": 0.8944,
+        "support": 7244.0
+      },
+      "Ravish": {
+        "precision": 0.3477,
+        "recall": 0.5742,
+        "f1-score": 0.4331,
+        "support": 155.0
+      },
+      "Sifat": {
+        "precision": 0.5625,
+        "recall": 0.7152,
+        "f1-score": 0.6297,
+        "support": 1422.0
+      },
+      "Son": {
+        "precision": 0.4773,
+        "recall": 0.6774,
+        "f1-score": 0.56,
+        "support": 31.0
+      },
+      "Taqlid": {
+        "precision": 0.4554,
+        "recall": 0.7541,
+        "f1-score": 0.5679,
+        "support": 61.0
+      },
+      "Undov": {
+        "precision": 0.3043,
+        "recall": 0.3889,
+        "f1-score": 0.3415,
+        "support": 18.0
+      },
+      "Yuklama": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      }
+    }
+  },
+  "environment": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3"
+  }
+}

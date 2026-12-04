@@ -95,6 +95,7 @@ Boshqa papkalar:
 - `reports/` — har bir bosqich statistikasi (`*_summary.md`) va oʻzgarishlar jurnali (`*_log.tsv`);
 - `review/` — tilshunos koʻrib chiqishi kerak boʻlgan yozuvlar;
 - `paper/dtai2024/` — maqola kodi va asl maʼlumotlari;
+- `experiments/` — soʻz turkumini lemma yozilishidan aniqlash tajribalari va `predict.py` vositasi ([natijalar](experiments/README.md));
 - `huggingface/README.md` — Hugging Face Datasets uchun dataset card.
 
 Bazani qayta yaratish va tekshirish:
@@ -160,4 +161,4 @@ Each row contains:
 
 `python scripts/build.py` regenerates everything from the untouched original in `data/raw/`. The pipeline has three logged stages: cleaning, linguistic curation and enrichment. Entries that need a linguist's decision are listed in `review/`. A Hugging Face dataset card is in `huggingface/README.md`.
 
-Licenses: data under [CC BY 4.0](LICENSE-DATA.md), code under [MIT](LICENSE). The code and data of the DTAI-2024 paper are in `paper/dtai2024/`. Planned work is in [ROADMAP.md](ROADMAP.md).
+Licenses: data under [CC BY 4.0](LICENSE-DATA.md), code under [MIT](LICENSE). The code and data of the DTAI-2024 paper are in `paper/dtai2024/`. `experiments/` reproduces the paper's experiment and adds character n-gram models: 59.7% → 89.1% accuracy on the paper's split, and 92.6% in 5-fold cross-validation on the curated lexicon. Planned work is in [ROADMAP.md](ROADMAP.md).

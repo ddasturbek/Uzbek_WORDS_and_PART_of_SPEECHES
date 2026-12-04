@@ -48,11 +48,21 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
 - `is_proper=0` boʻlgan, soʻzlar roʻyxatida yoʻq ~17 000 lemma orasida hali belgilanmagan atoqli otlar bor. Ularni nomlar roʻyxati yoki qoʻlda tekshiruv bilan belgilash kerak.
 - Ruscha oʻzlashmalarning kirill shakli (`ц`, `ь`) uchun istisnolar roʻyxati kerak.
 
-## 4-bosqich: modellar va baholash
+## ✅ 4-bosqich: modellar va baholash
 
-- Maqola tajribasini aniq takrorlash. Bazaviy koʻrsatkich (eng koʻp uchraydigan turkum) ham hisobotga kiritiladi.
-- Belgi n-grammlari va qoʻshimchalarga asoslangan modellar.
-- Stratifikatsiyalangan boʻlinish, macro-F1 va har bir turkum boʻyicha hisobot.
+- `experiments/paper_reproduction.py`: maqola tajribasi aynan takrorlandi (NB 59.71%, maqolada 59.67%).
+  - Bazaviy model (har doim "Ot") 58.04% beradi.
+  - Sababi: test soʻzlarining 88% i uchun soʻz darajasidagi `CountVectorizer` birorta ham belgi topmaydi.
+  - Xuddi shu boʻlinishda harf n-gramm + Linear SVM **89.07%** beradi.
+- `experiments/lexicon_models.py`: tozalangan baza ustida 5 karrali kross-validatsiya.
+  - Eng yaxshi natija: harf n-gramm + Linear SVM **92.56%** (bazaviy model 73.33%).
+  - Macro-F1 boʻyicha eng yaxshisi balanced Logistic Regression: 0.450.
+  - Turkumlar boʻyicha hisobot va chalkashlik matritsasi tuzildi.
+- `experiments/predict.py`: soʻzni avval bazadan qidiradi, topilmasa modeldan taxmin qiladi.
+
+**Ochiq qolgan ishlar:**
+- Modelning ot↔sifat boʻyicha bazaga zid taxminlaridan foydalanib, belgilashdagi xatolarni topish.
+- Kontekstli (gap darajasidagi) POS-tegging uchun UzbekPOS / UD treebanklari bilan bogʻlash.
 
 ## 5-bosqich: hamjamiyat va reliz
 
