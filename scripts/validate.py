@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT = ROOT / "data/processed/lemmas.tsv"
 
-HEADER = ["lemma", "lemma_ascii", "pos"]
+HEADER = ["lemma", "lemma_ascii", "pos", "in_wordlist"]
 ALLOWED_POS = {
     "ot", "fe'l", "sifat", "ravish", "son", "olmosh",
     "komakchi", "boglovchi", "yuklama", "modal", "taqlid", "undov",
@@ -36,10 +36,12 @@ def validate(path: Path) -> list[str]:
     prev_key = None
     for n, line in enumerate(lines[1:], start=2):
         cols = line.split("\t")
-        if len(cols) != 3:
-            errors.append(f"{n}: ustunlar soni {len(cols)} (3 bo'lishi kerak)")
+        if len(cols) != len(HEADER):
+            errors.append(f"{n}: ustunlar soni {len(cols)} ({len(HEADER)} bo'lishi kerak)")
             continue
-        lemma, ascii_, pos = cols
+        lemma, ascii_, pos, in_wl = cols
+        if in_wl not in {"0", "1"}:
+            errors.append(f"{n}: in_wordlist 0 yoki 1 bo'lishi kerak: {in_wl!r}")
         if not LEMMA_RE.match(lemma):
             errors.append(f"{n}: ruxsat etilmagan belgi yoki chekka belgi: {lemma!r}")
         if "'" in lemma:
