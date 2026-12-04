@@ -8,7 +8,8 @@ Bu fayl `scripts/clean.py` tomonidan avtomatik yaratiladi.
 | Tozalangan bazadagi qatorlar | 67913 |
 | Noyob lemmalar | 66099 |
 | Olib tashlangan takrorlar | 326 |
-| Ko'rib chiqish uchun chiqarib tashlangan | 7 |
+| Qo'lda o'chirilgan (`drop`) | 7 |
+| Ko'rib chiqish uchun chiqarib tashlangan (`review`) | 0 |
 | Imlodan tashqari tuzatilgan qatorlar | 38 |
 
 ## Qo'llangan qoidalar
@@ -16,6 +17,7 @@ Bu fayl `scripts/clean.py` tomonidan avtomatik yaratiladi.
 | Qoida | Tavsif | Qo'llanishlar |
 |---|---|---:|
 | `manual_fix` | Qo'lda tuzatish (`data/manual_fixes.tsv`) | 20 |
+| `manual_drop` | Qo'lda o'chirish (`data/manual_fixes.tsv`, `drop`) | 7 |
 | `strip_whitespace` | Ortiqcha bo'sh joylarni olib tashlash | 5 |
 | `remove_combining_marks` | Birlashtiruvchi diakritik belgilarni olib tashlash | 1 |
 | `lowercase` | Kichik harfga o'tkazish | 1 |
@@ -23,12 +25,6 @@ Bu fayl `scripts/clean.py` tomonidan avtomatik yaratiladi.
 | `unify_apostrophe` | Apostrof variantlarini birxillashtirish | 18 |
 | `strip_trailing_junk` | Oxiridagi `.` va `*` belgilarini olib tashlash | 6 |
 | `official_orthography` | Rasmiy imlo: `o'`, `g'` → `oʻ`, `gʻ`; tutuq → `ʼ` | 9561 |
-
-## Chiqarib tashlangan yozuvlar sababi
-
-| Sabab | Soni |
-|---|---:|
-| `manual_review` | 7 |
 
 ## Ko'rib chiqish uchun belgilangan (bazada qoldi)
 

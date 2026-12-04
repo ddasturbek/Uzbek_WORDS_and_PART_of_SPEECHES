@@ -40,17 +40,20 @@ def test_manual_fix_split_and_review():
     fixes = {
         "a va b": ("replace", "kelmoq|ketmoq", ""),
         "x1": ("review", "", "aniq emas"),
+        "y2": ("drop", "", "o'chirish"),
     }
-    rows = [(2, "a va b", "fe'l"), (3, "x1", "ot"), (4, "kelmoq", "fe'l")]
-    unique, dups, review = clean.clean(rows, fixes)
+    rows = [(2, "a va b", "fe'l"), (3, "x1", "ot"), (4, "kelmoq", "fe'l"), (5, "y2", "ot")]
+    unique, dups, review, dropped = clean.clean(rows, fixes)
     assert [(e.lemma, e.pos) for e in unique] == [("kelmoq", "fe'l"), ("ketmoq", "fe'l")]
     assert len(dups) == 1
     assert any(r["status"] == "excluded" and r["raw"] == "x1" for r in review)
+    assert [e.raw for e in dropped] == ["y2"]
+    assert not any(r["raw"] == "y2" for r in review)
 
 
 def test_duplicates_after_normalisation():
     rows = [(2, "so'z", "ot"), (3, "so’z", "ot"), (4, "so'z", "sifat")]
-    unique, dups, _ = clean.clean(rows, {})
+    unique, dups, _, _ = clean.clean(rows, {})
     assert [(e.lemma, e.pos) for e in unique] == [("soʻz", "ot"), ("soʻz", "sifat")]
     assert len(dups) == 1
 

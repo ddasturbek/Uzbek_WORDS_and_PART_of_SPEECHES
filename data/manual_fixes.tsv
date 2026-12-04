@@ -9,18 +9,18 @@ jumboq1	replace	jumboq	oxiridagi omonim raqami olib tashlandi
 oylik1	replace	oylik	oxiridagi omonim raqami olib tashlandi
 postanovka1	replace	postanovka	oxiridagi omonim raqami olib tashlandi
 tuzilma1	replace	tuzilma	oxiridagi omonim raqami olib tashlandi
-javog'1	review		raqam harfmi yoki omonim raqamimi, aniq emas
-ora11	review		raqamlar o'rnida qaysi harflar turgani aniq emas
-yetimtog1	review		1 = l (yetimtol) yoki ' (yetimtog') bo'lishi mumkin
+javog'1	drop		raqam harfmi yoki omonim raqamimi, aniq emas — muallif qarori bilan o'chirildi
+ora11	drop		raqamlar o'rnida qaysi harflar turgani aniq emas — muallif qarori bilan o'chirildi
+yetimtog1	drop		1 = l (yetimtol) yoki ' (yetimtog') bo'lishi mumkin — muallif qarori bilan o'chirildi
 ideologq.mafkurachi.	replace	ideolog|mafkurachi	ikki so'z bitta qatorga yopishib qolgan
-qizk.etgan	review		so'zning asl shakli aniq emas
+qizk.etgan	drop		so'zning asl shakli aniq emas — muallif qarori bilan o'chirildi
 sarfiyat[a.	replace	sarfiyat	ortiqcha belgilar olib tashlandi
 oqqapchig*ay	replace	oqqapchig'ay	* -> '
 ullubog*	replace	ullubog'	* -> '
 hayqir tirmoq	replace	hayqirtirmoq	ortiqcha bo'sh joy
 hayrat lanmoq	replace	hayratlanmoq	ortiqcha bo'sh joy
 so'limoq va so'lmoq	replace	so'limoq|so'lmoq	ikki variant ikki qatorga ajratildi
-ig'ali johillashmoq	review		so'z birikmasi aniq emas
-fikr-	review		chiziqcha bilan tugagan, so'z to'liq emas
-noz-	review		chiziqcha bilan tugagan, so'z to'liq emas
+ig'ali johillashmoq	drop		so'z birikmasi aniq emas — muallif qarori bilan o'chirildi
+fikr-	drop		chiziqcha bilan tugagan, so'z to'liq emas — muallif qarori bilan o'chirildi
+noz-	drop		chiziqcha bilan tugagan, so'z to'liq emas — muallif qarori bilan o'chirildi
 kattaqoërgëon	replace	kattaqo'rg'on	ë belgisi ' o'rnida yozilgan (kodlash xatosi)

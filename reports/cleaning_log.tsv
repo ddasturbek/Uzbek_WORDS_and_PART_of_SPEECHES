@@ -11,9 +11,11 @@ raw_line	raw_lemma	pos	rule	before	after
 10542	chirch1q	ot	manual_fix	chirch1q	chirchiq
 12370	dinоrа	ot	cyrillic_to_latin	dinоrа	dinora
 14491	e’tibor	ot	unify_apostrophe	e’tibor	e'tibor
+15014	fikr-	ot	manual_drop	fikr-	
 17065	gsyi̇h	ot	remove_combining_marks	gsyi̇h	gsyih
 19283	ideologq.mafkurachi.	ot	manual_fix	ideologq.mafkurachi.	ideolog
 19283	ideologq.mafkurachi.	ot	manual_fix	ideologq.mafkurachi.	mafkurachi
+21294	javog'1	ot	manual_drop	javog'1	
 22085	jumboq1	ot	manual_fix	jumboq1	jumboq
 23001	katqal’a	ot	unify_apostrophe	katqal’a	katqal'a
 23012	kattamo’g'ul	ot	unify_apostrophe	kattamo’g'ul	kattamo'g'ul
@@ -30,11 +32,14 @@ raw_line	raw_lemma	pos	rule	before	after
 31388	mаftunа	ot	cyrillic_to_latin	mаftunа	maftuna
 31389	mаxsunbеk	ot	cyrillic_to_latin	mаxsunbеk	maxsunbek
 32428	nitsщechilik	ot	cyrillic_to_latin	nitsщechilik	nitsshechilik
+32974	noz-	ot	manual_drop	noz-	
 34054	o'zbek*	ot	strip_trailing_junk	o'zbek*	o'zbek
 35245	oqqapchig*ay	ot	manual_fix	oqqapchig*ay	oqqapchig'ay
+35317	ora11	ot	manual_drop	ora11	
 36041	oylik1	ot	manual_fix	oylik1	oylik
 36310	o’lim	ot	unify_apostrophe	o’lim	o'lim
 37959	postanovka1	ot	manual_fix	postanovka1	postanovka
+39633	qizk.etgan	ot	manual_drop	qizk.etgan	
 42048	rishva(t)xo'rlik	ot	manual_fix	rishva(t)xo'rlik	rishvatxo'rlik
 43543	sarfiyat[a.	ot	manual_fix	sarfiyat[a.	sarfiyat
 46497	shоhsаnам	ot	cyrillic_to_latin	shоhsаnам	shohsanam
@@ -51,12 +56,14 @@ raw_line	raw_lemma	pos	rule	before	after
 56179	xoncharbog’	ot	unify_apostrophe	xoncharbog’	xoncharbog'
 56959	yangiyo'1	ot	manual_fix	yangiyo'1	yangiyo'l
 57270	yel*	ot	strip_trailing_junk	yel*	yel
+57433	yetimtog1	ot	manual_drop	yetimtog1	
 58589	zaboyщik	ot	cyrillic_to_latin	zaboyщik	zaboyshik
 59058	za’far	ot	unify_apostrophe	za’far	za'far
 59323	ziyodаbоnu	ot	cyrillic_to_latin	ziyodаbоnu	ziyodabonu
 60171	bedorlanmoq.	fe'l	strip_trailing_junk	bedorlanmoq.	bedorlanmoq
 61867	hayqir tirmoq	fe'l	manual_fix	hayqir tirmoq	hayqirtirmoq
 61868	hayrat lanmoq	fe'l	manual_fix	hayrat lanmoq	hayratlanmoq
+61995	ig'ali johillashmoq	fe'l	manual_drop	ig'ali johillashmoq	
 62277	 jodilamoq	fe'l	strip_whitespace	 jodilamoq	jodilamoq
 62394	jo'Valamoq	fe'l	lowercase	jo'Valamoq	jo'valamoq
 65542	so'limoq va so'lmoq	fe'l	manual_fix	so'limoq va so'lmoq	so'limoq

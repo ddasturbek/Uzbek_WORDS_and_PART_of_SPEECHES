@@ -1,11 +1,4 @@
 raw_line	raw_lemma	lemma	pos	status	reason	note
-15014	fikr-		ot	excluded	manual_review	chiziqcha bilan tugagan, so'z to'liq emas
-21294	javog'1		ot	excluded	manual_review	raqam harfmi yoki omonim raqamimi, aniq emas
-32974	noz-		ot	excluded	manual_review	chiziqcha bilan tugagan, so'z to'liq emas
-35317	ora11		ot	excluded	manual_review	raqamlar o'rnida qaysi harflar turgani aniq emas
-39633	qizk.etgan		ot	excluded	manual_review	so'zning asl shakli aniq emas
-57433	yetimtog1		ot	excluded	manual_review	1 = l (yetimtol) yoki ' (yetimtog') bo'lishi mumkin
-61995	ig'ali johillashmoq		fe'l	excluded	manual_review	so'z birikmasi aniq emas
 5576	ağizel	ağizel	ot	kept	foreign_letters	
 6536	bağras	bağras	ot	kept	foreign_letters	
 7287	beyoğlu	beyoğlu	ot	kept	foreign_letters	

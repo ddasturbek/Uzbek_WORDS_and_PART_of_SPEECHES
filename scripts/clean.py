@@ -6,7 +6,12 @@ Kirish:  data/raw/lemmas_and_poses.tsv   (asl fayl, o'zgartirilmaydi)
 Chiqish: data/processed/lemmas.tsv       (tozalangan baza)
          reports/cleaning_log.tsv        (har bir o'zgarish: qator, qoida, avval, keyin)
          reports/cleaning_summary.md     (umumiy statistika)
-         review/needs_review.tsv         (chiqarib tashlangan va belgilangan yozuvlar)
+         review/needs_review.tsv         (ko'rib chiqish uchun belgilangan yozuvlar)
+
+manual_fixes.tsv dagi amallar:
+  replace  - lemmani `value` ga almashtirish (`a|b` - ikki qatorga ajratish)
+  review   - bazaga kiritmaslik, review/needs_review.tsv ga yozish
+  drop     - butunlay o'chirish (faqat cleaning_log.tsv ga yoziladi)
 
 Skript deterministik: bir xil kirishdan har doim bir xil chiqish olinadi.
 Ishga tushirish:  python scripts/clean.py
@@ -151,7 +156,7 @@ def load_manual_fixes(path: Path) -> dict[str, tuple[str, str, str]]:
     fixes = {}
     with path.open(encoding="utf-8", newline="") as fh:
         for row in csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE):
-            if row["action"] not in {"replace", "review"}:
+            if row["action"] not in {"replace", "review", "drop"}:
                 raise ValueError(f"Noma'lum action: {row}")
             fixes[row["raw_lemma"]] = (row["action"], row["value"] or "", row["note"] or "")
     return fixes
@@ -175,12 +180,18 @@ def read_raw(path: Path) -> list[tuple[int, str, str]]:
 def clean(rows, fixes):
     kept: list[Entry] = []
     review: list[dict] = []
+    dropped: list[Entry] = []
     for line, raw, pos in rows:
         pos = pos.strip()
         targets = [raw]
         manual = None
         if raw in fixes:
             action, value, note = fixes[raw]
+            if action == "drop":
+                e = Entry(line=line, raw=raw, pos=pos, lemma=raw)
+                e.changes.append(("manual_drop", raw, ""))
+                dropped.append(e)
+                continue
             if action == "review":
                 review.append(dict(line=line, raw=raw, lemma="", pos=pos,
                                    status="excluded", reason="manual_review", note=note))
@@ -216,10 +227,10 @@ def clean(rows, fixes):
         for fl in flags_for(to_ascii(e.lemma), e.pos):
             review.append(dict(line=e.line, raw=e.raw, lemma=e.lemma, pos=e.pos,
                                status="kept", reason=fl, note=""))
-    return unique, dups, review
+    return unique, dups, review, dropped
 
 
-def write_outputs(unique, dups, review, rows, out_root: Path) -> dict:
+def write_outputs(unique, dups, review, dropped, rows, out_root: Path) -> dict:
     (out_root / "data/processed").mkdir(parents=True, exist_ok=True)
     (out_root / "reports").mkdir(parents=True, exist_ok=True)
     (out_root / "review").mkdir(parents=True, exist_ok=True)
@@ -233,7 +244,7 @@ def write_outputs(unique, dups, review, rows, out_root: Path) -> dict:
     rule_counts = Counter()
     with (out_root / "reports/cleaning_log.tsv").open("w", encoding="utf-8", newline="") as fh:
         fh.write("raw_line\traw_lemma\tpos\trule\tbefore\tafter\n")
-        for e in sorted(unique + [d for d, _ in dups], key=lambda e: (e.line, e.lemma)):
+        for e in sorted(unique + [d for d, _ in dups] + dropped, key=lambda e: (e.line, e.lemma)):
             for rule, before, after in e.changes:
                 if rule == "official_orthography":
                     rule_counts[rule] += 1
@@ -254,6 +265,7 @@ def write_outputs(unique, dups, review, rows, out_root: Path) -> dict:
         raw_rows=len(rows),
         kept=len(unique),
         duplicates=len(dups),
+        dropped=len(dropped),
         excluded=sum(r["status"] == "excluded" for r in review),
         changed_rows=sum(1 for e in unique if any(c[0] != "official_orthography" for c in e.changes)),
         rules=rule_counts,
@@ -268,6 +280,7 @@ def write_outputs(unique, dups, review, rows, out_root: Path) -> dict:
 
 RULE_DESC = {
     "manual_fix": "Qo'lda tuzatish (`data/manual_fixes.tsv`)",
+    "manual_drop": "Qo'lda o'chirish (`data/manual_fixes.tsv`, `drop`)",
     "strip_whitespace": "Ortiqcha bo'sh joylarni olib tashlash",
     "remove_combining_marks": "Birlashtiruvchi diakritik belgilarni olib tashlash",
     "lowercase": "Kichik harfga o'tkazish",
@@ -290,7 +303,8 @@ def write_summary(s: dict, path: Path) -> None:
         f"| Tozalangan bazadagi qatorlar | {s['kept']} |",
         f"| Noyob lemmalar | {s['unique_lemmas']} |",
         f"| Olib tashlangan takrorlar | {s['duplicates']} |",
-        f"| Ko'rib chiqish uchun chiqarib tashlangan | {s['excluded']} |",
+        f"| Qo'lda o'chirilgan (`drop`) | {s['dropped']} |",
+        f"| Ko'rib chiqish uchun chiqarib tashlangan (`review`) | {s['excluded']} |",
         f"| Imlodan tashqari tuzatilgan qatorlar | {s['changed_rows']} |",
         "",
         "## Qo'llangan qoidalar",
@@ -300,9 +314,11 @@ def write_summary(s: dict, path: Path) -> None:
     ]
     for rule, desc in RULE_DESC.items():
         lines.append(f"| `{rule}` | {desc} | {s['rules'].get(rule, 0)} |")
-    lines += ["", "## Chiqarib tashlangan yozuvlar sababi", "", "| Sabab | Soni |", "|---|---:|"]
-    for k, v in sorted(s["excluded_reasons"].items()):
-        lines.append(f"| `{k}` | {v} |")
+    if s["excluded_reasons"]:
+        lines += ["", "## Ko'rib chiqish uchun chiqarib tashlangan yozuvlar", "",
+                  "| Sabab | Soni |", "|---|---:|"]
+        for k, v in sorted(s["excluded_reasons"].items()):
+            lines.append(f"| `{k}` | {v} |")
     lines += ["", "## Ko'rib chiqish uchun belgilangan (bazada qoldi)", "",
               "| Belgi | Soni |", "|---|---:|"]
     for k, v in sorted(s["flags"].items(), key=lambda x: -x[1]):
@@ -320,10 +336,11 @@ def main(argv=None) -> int:
     ap.add_argument("--out", type=Path, default=ROOT)
     a = ap.parse_args(argv)
     rows = read_raw(a.raw)
-    unique, dups, review = clean(rows, load_manual_fixes(a.fixes))
-    s = write_outputs(unique, dups, review, rows, a.out)
+    unique, dups, review, dropped = clean(rows, load_manual_fixes(a.fixes))
+    s = write_outputs(unique, dups, review, dropped, rows, a.out)
     print(f"{s['raw_rows']} qator -> {s['kept']} qator "
-          f"({s['duplicates']} takror, {s['excluded']} chiqarib tashlandi)")
+          f"({s['duplicates']} takror, {s['dropped']} o'chirildi, "
+          f"{s['excluded']} ko'rib chiqishga ajratildi)")
     return 0
 
 
