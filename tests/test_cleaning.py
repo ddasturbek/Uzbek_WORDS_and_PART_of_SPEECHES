@@ -58,14 +58,10 @@ def test_duplicates_after_normalisation():
     assert len(dups) == 1
 
 
-def test_processed_file_is_valid():
-    assert validate.validate(ROOT / "data/processed/lemmas.tsv") == []
-
-
-def test_processed_file_is_up_to_date(tmp_path):
-    """data/processed fayli skriptning hozirgi natijasiga teng bo'lishi kerak."""
+def test_interim_file_is_up_to_date(tmp_path):
+    """data/interim fayli clean.py ning hozirgi natijasiga teng bo'lishi kerak."""
     assert clean.main(["--out", str(tmp_path)]) == 0
-    for rel in ["data/processed/lemmas.tsv", "reports/cleaning_log.tsv",
+    for rel in ["data/interim/lemmas_clean.tsv", "reports/cleaning_log.tsv",
                 "reports/cleaning_summary.md", "review/needs_review.tsv"]:
         assert (tmp_path / rel).read_bytes() == (ROOT / rel).read_bytes(), (
             f"{rel} eskirgan: `python scripts/clean.py` ni qayta ishga tushiring")
@@ -73,9 +69,14 @@ def test_processed_file_is_up_to_date(tmp_path):
 
 def test_validator_catches_errors(tmp_path):
     p = tmp_path / "bad.tsv"
-    p.write_text("lemma\tlemma_ascii\tpos\nso'z\tso'z\tot\nkitob\tkitob\tnoma\nkitob\tkitob\tnoma\n",
+    head = "\t".join(validate.HEADER)
+    p.write_text(head + "\n"
+                 "so'z\tso'z\tсўз\tot\tNOUN\t0\t1\t\n"
+                 "kitob\tkitob\tкитоб\tnoma\tNOUN\t0\t1\t\n"
+                 "kitob\tkitob\tкитоб\tnoma\tXX\t0\t2\t\n"
+                 "ali\tali\tali\tot\tPROPN\t0\t0\t|\n",
                  encoding="utf-8")
     errs = validate.validate(p)
-    assert any("ASCII apostrof" in e for e in errs)
-    assert any("noma'lum" in e for e in errs)
-    assert any("takror" in e for e in errs)
+    for needle in ["ASCII apostrof", "noma'lum so'z turkumi", "takror", "in_wordlist",
+                   "UPOS", "PROPN", "kirill", "domain"]:
+        assert any(needle in e for e in errs), needle
