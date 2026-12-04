@@ -5,7 +5,7 @@ Bu fayl `scripts/curate.py` tomonidan avtomatik yaratiladi.
 | Ko'rsatkich | Avval | Keyin |
 |---|---:|---:|
 | Noyob lemmalar | 66099 | 62381 |
-| (lemma, turkum) juftlari | 67913 | 64074 |
+| (lemma, turkum) juftlari | 67913 | 64077 |
 | So'zlar ro'yxatida bor lemmalar (`in_wordlist=1`) | | 33185 |
 
 ## Qoidalar
@@ -16,14 +16,14 @@ Bu fayl `scripts/curate.py` tomonidan avtomatik yaratiladi.
 | `R2_mok_typo` | `-mok`/`-maq` xatosi, to'g'ri shakli bor — o'chirildi | 29 | 29 |
 | `R3_plural` | `-lar` ko'plik shakli, birlik shakli bor — o'chirildi | 19 | 19 |
 | `R4_too_short` | 1–2 harfli, so'zlar ro'yxatida yo'q — o'chirildi | 93 | 93 |
-| `R5_wordlist_pos` | Turkumlar so'zlar ro'yxati asosida tuzatildi | 5456 | 0 |
+| `R5_wordlist_pos` | Turkumlar so'zlar ro'yxati asosida tuzatildi | 5483 | 0 |
 | `R6_closed_class` | Yopiq turkumlar (`data/curation/closed_classes.tsv`) | 186 | 30 |
 
 ## So'z turkumlari
 
 | Turkum | Avval | Keyin |
 |---|---:|---:|
-| ot | 57147 | 48787 |
+| ot | 57147 | 48763 |
 | fe'l | 8215 | 8243 |
 | sifat | 1423 | 5222 |
 | son | 49 | 120 |
@@ -32,7 +32,7 @@ Bu fayl `scripts/curate.py` tomonidan avtomatik yaratiladi.
 | komakchi | 59 | 84 |
 | boglovchi | 24 | 52 |
 | yuklama | 18 | 38 |
-| modal | 56 | 56 |
+| modal | 56 | 83 |
 | taqlid | 160 | 266 |
 | undov | 48 | 107 |
 

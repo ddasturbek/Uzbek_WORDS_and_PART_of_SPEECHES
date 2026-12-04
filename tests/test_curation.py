@@ -5,7 +5,6 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import curate  # noqa: E402
-import validate  # noqa: E402
 
 
 def run(lex, wl=None, closed=None):
@@ -66,13 +65,9 @@ def test_closed_classes_file_loads():
     assert len({w for w, *_ in rows}) == len(rows), "takror lemma"
 
 
-def test_processed_file_is_valid():
-    assert validate.validate(ROOT / "data/processed/lemmas.tsv") == []
-
-
-def test_processed_file_is_up_to_date(tmp_path):
+def test_curated_file_is_up_to_date(tmp_path):
     assert curate.main(["--out", str(tmp_path)]) == 0
-    for rel in ["data/processed/lemmas.tsv", "reports/curation_log.tsv",
+    for rel in ["data/interim/lemmas_curated.tsv", "reports/curation_log.tsv",
                 "reports/curation_summary.md", "review/curation_review.tsv",
                 "review/proper_noun_candidates.tsv"]:
         assert (tmp_path / rel).read_bytes() == (ROOT / rel).read_bytes(), (

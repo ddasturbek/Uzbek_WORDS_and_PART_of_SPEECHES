@@ -69,11 +69,14 @@ def test_interim_file_is_up_to_date(tmp_path):
 
 def test_validator_catches_errors(tmp_path):
     p = tmp_path / "bad.tsv"
-    p.write_text("lemma\tlemma_ascii\tpos\tin_wordlist\n"
-                 "so'z\tso'z\tot\t1\nkitob\tkitob\tnoma\t1\nkitob\tkitob\tnoma\t2\n",
+    head = "\t".join(validate.HEADER)
+    p.write_text(head + "\n"
+                 "so'z\tso'z\tсўз\tot\tNOUN\t0\t1\t\n"
+                 "kitob\tkitob\tкитоб\tnoma\tNOUN\t0\t1\t\n"
+                 "kitob\tkitob\tкитоб\tnoma\tXX\t0\t2\t\n"
+                 "ali\tali\tali\tot\tPROPN\t0\t0\t|\n",
                  encoding="utf-8")
     errs = validate.validate(p)
-    assert any("ASCII apostrof" in e for e in errs)
-    assert any("noma'lum" in e for e in errs)
-    assert any("takror" in e for e in errs)
-    assert any("in_wordlist" in e for e in errs)
+    for needle in ["ASCII apostrof", "noma'lum so'z turkumi", "takror", "in_wordlist",
+                   "UPOS", "PROPN", "kirill", "domain"]:
+        assert any(needle in e for e in errs), needle
