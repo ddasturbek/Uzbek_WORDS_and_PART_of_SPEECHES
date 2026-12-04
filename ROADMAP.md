@@ -12,6 +12,8 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
   - takror yozuvlarni olib tashlaydi.
 - Har bir oʻzgarish jurnalga yoziladi, shubhali yozuvlar ko'rib chiqish ro'yxatiga ajratiladi.
 - Validator, testlar va GitHub Actions CI qoʻshildi.
+- Asl shakli aniqlab boʻlmaydigan 7 ta yozuv muallif qarori bilan oʻchirildi.
+- Litsenziya qoʻshildi: maʼlumotlar uchun CC BY 4.0, kod uchun MIT.
 
 ## 2-bosqich: lingvistik tuzatishlar
 
@@ -24,8 +26,7 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
   - `verb_suffix_not_verb`: `-moq` bilan tugagan, lekin feʼl deb belgilanmagan soʻzlar;
   - `very_short`: juda qisqa yozuvlar;
   - `foreign_letters`, `non_uzbek_letter`: chet el harflari bor soʻzlar.
-- Atoqli otlarni (ism, familiya, joy nomlari) alohida teg yoki alohida faylga ajratish.
-- Chiqarib tashlangan 7 ta yozuvni tiklash yoki butunlay oʻchirish.
+- Atoqli otlar (ism, familiya, joy nomlari) bazada qoladi (muallif qarori). Ular alohida ustun bilan belgilanadi (`is_proper` yoki `atoqli_ot` teg).
 
 ## 3-bosqich: format va moslik
 
@@ -42,5 +43,5 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
 
 ## 5-bosqich: hamjamiyat va reliz
 
-- `CONTRIBUTING.md`, issue shablonlari, `CITATION.cff`, LICENSE.
+- `CONTRIBUTING.md`, issue shablonlari, `CITATION.cff`.
 - v1.0 relizi va Zenodo orqali DOI olish.
