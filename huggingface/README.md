@@ -30,7 +30,7 @@ A lexicon of **62,381 Uzbek lemmas** with **64,077 (lemma, POS) rows**. Each row
 - whether it appears in the reference word list;
 - subject-domain labels, where available.
 
-Source repository: https://github.com/ddasturbek/Uzbek_WORDS_and_PART_of_SPEECHES
+Source repository: https://github.com/ddasturbek/uzbek-lemma-pos-lexicon
 
 ## Fields
 
