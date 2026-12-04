@@ -1,5 +1,10 @@
 # Oʻzbek tili lemmalari va soʻz turkumlari bazasi
 
+[![validate](https://github.com/ddasturbek/uzbek-lemma-pos-lexicon/actions/workflows/validate.yml/badge.svg)](https://github.com/ddasturbek/uzbek-lemma-pos-lexicon/actions/workflows/validate.yml)
+[![version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
+[![data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA.md)
+[![code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
+
 *Uzbek lemma and part-of-speech lexicon — English summary below.*
 
 Bu repoda oʻzbek tilidagi **62 381 ta lemma** va ularning soʻz turkumlari jamlangan. Bitta lemma bir nechta turkumga tegishli boʻlishi mumkin, shuning uchun bazada jami **64 077 ta qator** bor.
@@ -107,23 +112,16 @@ python -m pytest -q tests
 
 ## Hissa qoʻshish
 
-`data/processed/`, `data/interim/` va `exports/` papkalaridagi fayllar qoʻlda tahrirlanmaydi, ular skriptlar tomonidan yaratiladi. Tuzatish kiritish tartibi:
+Xato topsangiz yoki soʻz yetishmasa, [Issue oching](../../issues/new/choose) (tayyor shablonlar bor) yoki Pull Request yuboring. Qoidalar va ish tartibi [CONTRIBUTING.md](CONTRIBUTING.md) da. Tilshunoslar uchun eng foydali ish `review/` papkasidagi roʻyxatlarni koʻrib chiqish.
 
-1. Tuzatishni tegishli joyga kiriting:
-   - imlo yoki belgi xatosi — `data/manual_fixes.tsv` (`replace`, `review`, `drop`);
-   - yordamchi soʻz turkumi — `data/curation/closed_classes.tsv` (`set`, `drop`);
-   - UPOS tegi — `data/curation/upos_overrides.tsv`;
-   - umumiy qoida — `scripts/` papkasidagi tegishli skript.
-2. `python scripts/build.py` ni ishga tushiring.
-3. Barcha oʻzgargan fayllarni commit qilib, Pull Request oching. CI bazani avtomatik tekshiradi.
+## Relizlar va yuklab olish
 
-## Hugging Face'ga yuklash
-
-`exports/lemmas.csv`, `exports/lemmas.jsonl` va `huggingface/README.md` fayllarini yangi dataset repozitoriysiga yuklang. Dataset card README sifatida yuklanadi.
+- Har bir versiya [Releases](../../releases) sahifasida maʼlumotlar arxivi bilan chiqariladi (`python scripts/make_dist.py`). Oʻzgarishlar tarixi: [CHANGELOG.md](CHANGELOG.md).
+- Hugging Face'ga yuklash tartibi [huggingface/UPLOAD.md](huggingface/UPLOAD.md) da.
 
 ## Iqtibos
 
-Bu bazadan foydalansangiz, iltimos, quyidagi maqolaga havola bering:
+Bu bazadan foydalansangiz, iltimos, quyidagi maqolaga havola bering. Iqtibos maʼlumotlari [CITATION.cff](CITATION.cff) faylida ham bor; GitHub'dagi **"Cite this repository"** tugmasi ularni APA va BibTeX formatida chiqarib beradi.
 
 ```bibtex
 @inproceedings{sharipov2024uzbekpos,
@@ -161,4 +159,4 @@ Each row contains:
 
 `python scripts/build.py` regenerates everything from the untouched original in `data/raw/`. The pipeline has three logged stages: cleaning, linguistic curation and enrichment. Entries that need a linguist's decision are listed in `review/`. A Hugging Face dataset card is in `huggingface/README.md`.
 
-Licenses: data under [CC BY 4.0](LICENSE-DATA.md), code under [MIT](LICENSE). The code and data of the DTAI-2024 paper are in `paper/dtai2024/`. `experiments/` reproduces the paper's experiment and adds character n-gram models: 59.7% → 89.1% accuracy on the paper's split, and 92.6% in 5-fold cross-validation on the curated lexicon. Planned work is in [ROADMAP.md](ROADMAP.md).
+Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Citation metadata is in [CITATION.cff](CITATION.cff). Licenses: data under [CC BY 4.0](LICENSE-DATA.md), code under [MIT](LICENSE). The code and data of the DTAI-2024 paper are in `paper/dtai2024/`. `experiments/` reproduces the paper's experiment and adds character n-gram models: 59.7% → 89.1% accuracy on the paper's split, and 92.6% in 5-fold cross-validation on the curated lexicon. Planned work is in [ROADMAP.md](ROADMAP.md).

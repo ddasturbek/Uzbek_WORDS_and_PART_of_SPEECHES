@@ -64,8 +64,17 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
 - Modelning ot↔sifat boʻyicha bazaga zid taxminlaridan foydalanib, belgilashdagi xatolarni topish.
 - Kontekstli (gap darajasidagi) POS-tegging uchun UzbekPOS / UD treebanklari bilan bogʻlash.
 
-## 5-bosqich: hamjamiyat va reliz
+## ✅ 5-bosqich: hamjamiyat va reliz
 
-- `CONTRIBUTING.md`, issue shablonlari, `CITATION.cff`.
-- Datasetni Hugging Face'ga joylash.
-- v1.0 relizi va Zenodo orqali DOI olish.
+- `CONTRIBUTING.md` yozildi: qaysi xato qaysi faylda tuzatiladi, ish tartibi va qoidalar.
+- Issue shablonlari (soʻz turkumi xatosi, yetishmayotgan soʻz, imlo xatosi, dastur xatosi), PR shabloni va `data: …` yorliqlari qoʻshildi.
+- `CITATION.cff` (rasmiy sxema boʻyicha tekshirilgan), `.zenodo.json`, `CHANGELOG.md` qoʻshildi.
+- `scripts/make_dist.py` relizlar uchun maʼlumotlar arxivini va Hugging Face papkasini tayyorlaydi; yuklash tartibi `huggingface/UPLOAD.md` da.
+- v1.0.0 relizi: Zenodo ulanganidan keyin chiqariladi, shunda DOI avtomatik beriladi.
+
+## Keyingi gʻoyalar
+
+- `review/` roʻyxatlarini tilshunos bilan koʻrib chiqish (v1.1).
+- Qolgan atoqli otlarni belgilash; ruscha oʻzlashmalar uchun kirill istisnolari.
+- Kontekstli POS-tegging: UzbekPOS / UD treebanklari bilan bogʻlash, lemmatizator.
+- Qoʻshimchalar va soʻz yasalishi maʼlumotlarini qoʻshish.

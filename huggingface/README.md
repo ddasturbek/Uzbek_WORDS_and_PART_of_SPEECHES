@@ -30,7 +30,9 @@ A lexicon of **62,381 Uzbek lemmas** with **64,077 (lemma, POS) rows**. Each row
 - whether it appears in the reference word list;
 - subject-domain labels, where available.
 
-Source repository: https://github.com/ddasturbek/uzbek-lemma-pos-lexicon
+Version: **1.0.0**. Source repository and full changelog: https://github.com/ddasturbek/uzbek-lemma-pos-lexicon
+
+Files: `lemmas.csv` (default config), `lemmas.tsv` (same table, tab-separated), `lemmas.jsonl` (one object per lemma).
 
 ## Fields
 
@@ -51,7 +53,8 @@ Some lemmas belong to more than one part of speech; such a lemma has one row per
 
 ```python
 from datasets import load_dataset
-ds = load_dataset("<user>/uzbek-lemma-pos-lexicon", split="train")
+ds = load_dataset("<hf-username>/uzbek-lemma-pos-lexicon", split="train")
+verbs = ds.filter(lambda r: r["upos"] == "VERB")
 ```
 
 ## Limitations
