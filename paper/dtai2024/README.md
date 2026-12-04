@@ -30,4 +30,4 @@ Lekin bitta muhim kuzatuv bor:
 - So'z darajasidagi `CountVectorizer` har bir soʻzni bitta belgi sifatida qabul qiladi. Shu sababli test soʻzlarining **88.2%** i uchun birorta ham maʼlum belgi topilmaydi.
 - Natijada model 12 482 ta test soʻzidan 12 089 tasini `Ot` deb bashorat qiladi.
 
-Bu masala va soʻzning ichki tuzilishini (qoʻshimchalarni) hisobga oladigan belgi-n-gramm modellari keyingi bosqichda koʻrib chiqiladi. Batafsil reja [../../ROADMAP.md](../../ROADMAP.md) faylida.
+Toʻliq takrorlash `experiments/paper_reproduction.py` da: [natijalar](../../experiments/results/paper_reproduction.md). Xuddi shu boʻlinishda soʻzning ichki tuzilishini (qoʻshimchalarni) hisobga oladigan harf n-gramm modeli **89.07%** aniqlik beradi. Batafsil: [experiments/README.md](../../experiments/README.md).
