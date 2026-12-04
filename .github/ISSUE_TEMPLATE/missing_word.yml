@@ -1,0 +1,20 @@
+name: "Yetishmayotgan so'z"
+description: "Bazada bo'lishi kerak bo'lgan so'z yo'q"
+title: "[yangi so'z] "
+labels: ["data: missing"]
+body:
+  - type: textarea
+    id: words
+    attributes:
+      label: So'z(lar) va turkum(lar)
+      description: "Har bir qatorga bitta: lemma — turkum"
+      placeholder: |
+        sen — olmosh
+        qayer — olmosh
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Asos
+      description: "Lug'at yoki matndagi misol"

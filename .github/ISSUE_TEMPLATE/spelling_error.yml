@@ -1,0 +1,26 @@
+name: "Imlo yoki yozuv xatosi"
+description: "Lemma noto'g'ri yozilgan, kirill shakli xato yoki yozuv so'z emas"
+title: "[imlo] "
+labels: ["data: spelling"]
+body:
+  - type: input
+    id: lemma
+    attributes:
+      label: Bazadagi yozuv
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Xato turi
+      options: ["Lotin yozuvi xato", "Kirill shakli xato", "So'z emas / o'chirish kerak", "Atoqli ot belgisi xato", "Boshqa"]
+    validations:
+      required: true
+  - type: input
+    id: correct
+    attributes:
+      label: To'g'ri shakli
+  - type: textarea
+    id: note
+    attributes:
+      label: Izoh

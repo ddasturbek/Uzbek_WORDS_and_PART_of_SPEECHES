@@ -1,0 +1,18 @@
+name: "Dastur xatosi"
+description: "Skript, test yoki CI ishlamayapti"
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Nima bo'ldi?
+      description: "Qaysi buyruq, qanday xato xabari"
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Muhit
+      placeholder: "Python 3.12, Windows 11"

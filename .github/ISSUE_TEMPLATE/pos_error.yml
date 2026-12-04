@@ -1,0 +1,31 @@
+name: "So'z turkumi xato"
+description: "So'zga noto'g'ri turkum berilgan yoki turkumi yetishmayapti"
+title: "[turkum] "
+labels: ["data: pos"]
+body:
+  - type: input
+    id: lemma
+    attributes:
+      label: Lemma
+      placeholder: "masalan: adolatli"
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Bazadagi turkum(lar)
+      placeholder: "masalan: ot"
+  - type: dropdown
+    id: correct
+    attributes:
+      label: To'g'ri turkum(lar)
+      multiple: true
+      options: ["ot", "feʼl", "sifat", "son", "olmosh", "ravish", "koʻmakchi", "bogʻlovchi", "yuklama", "modal", "taqlid", "undov"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Asos
+      description: "Lug'at, grammatika manbasi yoki gapdagi misol"
+      placeholder: "O'zbek tilining izohli lug'ati: ... / Misol: Adolatli qaror chiqarildi."
