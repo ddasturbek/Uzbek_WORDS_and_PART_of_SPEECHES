@@ -1,32 +1,16 @@
 # Oʻzbek tili lemmalari va soʻz turkumlari bazasi
 
-*Uzbek lemmas and part-of-speech lexicon — English summary below.*
+*Uzbek lemma and part-of-speech lexicon — English summary below.*
 
-Bu repoda oʻzbek tilidagi **62 381 ta noyob lemma** va ularning soʻz turkumlari jamlangan. Bitta lemma bir nechta turkumga tegishli boʻlishi mumkin, shuning uchun bazada jami **64 074 ta (lemma, turkum) jufti** bor. Baza oʻzbek tili uchun NLP vositalari yaratishga moʻljallangan: POS-tegging, lemmatizatsiya, imlo tekshiruvi va boshqalar.
+Bu repoda oʻzbek tilidagi **62 381 ta lemma** va ularning soʻz turkumlari jamlangan. Bitta lemma bir nechta turkumga tegishli boʻlishi mumkin, shuning uchun bazada jami **64 077 ta qator** bor.
 
-## Tuzilma
+Har bir lemma uchun quyidagilar berilgan:
+- lotin (rasmiy imlo va ASCII) hamda kirill yozuvidagi shakli;
+- anʼanaviy soʻz turkumi va Universal Dependencies (UPOS) tegi;
+- atoqli ot belgisi;
+- soha belgisi (botanika, tibbiyot …).
 
-```
-data/
-  raw/lemmas_and_poses.tsv     asl baza (oʻzgartirilmaydi)
-  interim/lemmas_clean.tsv     1-bosqich: imlo va belgilar tozalangan
-  processed/lemmas.tsv         2-bosqich: yakuniy baza — shundan foydalaning
-  manual_fixes.tsv             yozuvlar boʻyicha qoʻlda tuzatishlar (1-bosqich)
-  curation/closed_classes.tsv  yopiq turkumlar roʻyxati (2-bosqich)
-scripts/
-  build.py                     hammasini qayta yaratish: clean -> curate -> validate
-  clean.py                     raw -> interim
-  curate.py                    interim -> processed (lingvistik qoidalar)
-  validate.py                  yakuniy bazani tekshirish
-reports/
-  cleaning_summary.md, cleaning_log.tsv   1-bosqich statistikasi va jurnali
-  curation_summary.md, curation_log.tsv   2-bosqich statistikasi va jurnali
-review/
-  needs_review.tsv, curation_review.tsv   tilshunos koʻrib chiqishi kerak boʻlgan yozuvlar
-  proper_noun_candidates.tsv              atoqli ot nomzodlari
-paper/dtai2024/                maqola kodi va asl maʼlumotlari (DTAI-2024)
-tests/                         pytest testlari
-```
+Baza oʻzbek tili uchun NLP vositalari yaratishga moʻljallangan: POS-tegging, lemmatizatsiya, imlo tekshiruvi va boshqalar.
 
 ## Format: `data/processed/lemmas.tsv`
 
@@ -34,69 +18,107 @@ UTF-8 kodlashdagi, tab bilan ajratilgan fayl. Qatorlar `lemma_ascii` boʻyicha s
 
 | Ustun | Tavsif | Misol |
 |---|---|---|
-| `lemma` | Rasmiy imlo: `oʻ`, `gʻ` uchun U+02BB, tutuq belgisi uchun U+02BC | `soʻz`, `maʼno` |
-| `lemma_ascii` | Barcha belgilar oddiy `'` bilan yozilgan shakl | `so'z`, `ma'no` |
-| `pos` | Soʻz turkumi | `ot` |
-| `in_wordlist` | `1` — soʻz maqoladagi soʻzlar roʻyxatida (`paper/dtai2024/uzbek_words.csv`) bor; `0` — yoʻq. `0` boʻlganlarning katta qismi atoqli otlar (ism, familiya, joy nomlari) | `1` |
+| `lemma` | Rasmiy imlo: `oʻ`, `gʻ` uchun U+02BB, tutuq belgisi uchun U+02BC | `qoʻshiq` |
+| `lemma_ascii` | Barcha belgilar oddiy `'` bilan yozilgan shakl | `qo'shiq` |
+| `lemma_cyrillic` | Kirill yozuvi (avtomatik). Oʻzbek alifbosida yoʻq harfli soʻzlar uchun boʻsh | `қўшиқ` |
+| `pos` | Anʼanaviy soʻz turkumi | `ot` |
+| `upos` | Universal Dependencies UPOS tegi | `NOUN` |
+| `is_proper` | `1` — atoqli ot deb avtomatik aniqlangan; `0` — aniqlanmagan | `0` |
+| `in_wordlist` | `1` — maqoladagi soʻzlar roʻyxatida (`paper/dtai2024/uzbek_words.csv`) bor | `1` |
+| `domain` | Soha belgilari, `\|` bilan ajratilgan | `botanika` |
 
-Agar lemma bir nechta turkumga tegishli boʻlsa, har bir turkum alohida qatorda yoziladi:
+Misol:
 
 ```
-bilan	bilan	komakchi	1
-bilan	bilan	boglovchi	1
+lemma     lemma_ascii  lemma_cyrillic  pos         upos   is_proper  in_wordlist  domain
+anvarjon  anvarjon     анваржон        ot          PROPN  1          0
+chunki    chunki       чунки           bogʻlovchi  SCONJ  0          1
+yaxshi    yaxshi       яхши            sifat       ADJ    0          1
+yaxshi    yaxshi       яхши            modal       ADV    0          1
 ```
 
-### Soʻz turkumlari
+Shu maʼlumotlar boshqa formatlarda ham bor:
+- `exports/lemmas.csv` — xuddi shu jadval CSV formatida;
+- `exports/lemmas.jsonl` — har bir lemma bitta JSON obyektida, turkumlari roʻyxat koʻrinishida.
 
-| Teg | Turkum | Soni |
-|---|---|---:|
-| `ot` | Ot | 48 787 |
-| `fe'l` | Feʼl | 8 243 |
-| `sifat` | Sifat | 5 222 |
-| `ravish` | Ravish | 954 |
-| `taqlid` | Taqlid soʻz | 266 |
-| `olmosh` | Olmosh | 145 |
-| `son` | Son | 120 |
-| `undov` | Undov | 107 |
-| `komakchi` | Koʻmakchi | 84 |
-| `modal` | Modal soʻz | 56 |
-| `boglovchi` | Bogʻlovchi | 52 |
-| `yuklama` | Yuklama | 38 |
+### Soʻz turkumlari va UPOS
 
-> **Diqqat.** Teg nomlari (`komakchi`, `boglovchi`) hozircha apostrofsiz yozilgan. Ular va UPOS moslamasi 3-bosqichda qoʻshiladi. Rejani [ROADMAP.md](ROADMAP.md) faylida koʻring.
+| `pos` | Turkum | `upos` | Qatorlar |
+|---|---|---|---:|
+| `ot` | Ot | `NOUN`; atoqli otlar uchun `PROPN` | 48 763 |
+| `feʼl` | Feʼl | `VERB` | 8 243 |
+| `sifat` | Sifat | `ADJ` | 5 222 |
+| `ravish` | Ravish | `ADV` | 954 |
+| `taqlid` | Taqlid soʻz | `ADV` | 266 |
+| `olmosh` | Olmosh | `PRON` | 145 |
+| `son` | Son | `NUM` | 120 |
+| `undov` | Undov | `INTJ` | 107 |
+| `koʻmakchi` | Koʻmakchi | `ADP` | 84 |
+| `modal` | Modal soʻz | `ADV`; `kerak`, `lozim`, `yoʻq` … uchun `AUX` | 83 |
+| `bogʻlovchi` | Bogʻlovchi | `CCONJ`; ergashtiruvchilar uchun `SCONJ` | 52 |
+| `yuklama` | Yuklama | `PART` | 38 |
+
+### Cheklovlar
+
+- **Atoqli otlar.** `is_proper` qoidalar asosida aniqlanadi: `-jon`, `-bek`, `-ova`, `-ovich` kabi qoʻshimchalar va chet el harflari boʻyicha. Bunday qoida faqat soʻzlar roʻyxatida yoʻq va faqat `ot` deb belgilangan soʻzlarga qoʻllanadi. Tanlanma tekshiruvida aniqlangan nomlarning deyarli hammasi haqiqatan atoqli ot chiqdi. Lekin bu qoidalar barcha nomlarni topmaydi: `is_proper=0` boʻlgan soʻzlar orasida ham atoqli otlar bor.
+- **Kirill yozuvi.** Avtomatik transliteratsiya qilinadi. Ruscha oʻzlashmalarda `ц`, `ь`, `ъ` kabi harflar notoʻgʻri chiqishi mumkin (masalan, `sirk` → `сирк`).
+- **UPOS.** Moslik taxminiy. UD qoʻllanmasida modal soʻz va taqlid soʻz uchun alohida teg yoʻq, shuning uchun ular `ADV` deb belgilangan.
 
 ## Foydalanish
 
 ```python
-import csv
-with open("data/processed/lemmas.tsv", encoding="utf-8") as f:
-    rows = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
+import pandas as pd
+df = pd.read_csv("data/processed/lemmas.tsv", sep="\t", quoting=3,
+                 keep_default_na=False, dtype=str)
+verbs = df[df.pos == "feʼl"]
 ```
 
 ```python
-import pandas as pd
-df = pd.read_csv("data/processed/lemmas.tsv", sep="\t", quoting=3, keep_default_na=False)
+import json
+with open("exports/lemmas.jsonl", encoding="utf-8") as f:
+    lexicon = {d["lemma"]: d for d in map(json.loads, f)}
 ```
 
-Bazani qayta yaratish va tekshirish uchun:
+## Tuzilma va qayta yaratish
+
+```
+data/raw/lemmas_and_poses.tsv        asl baza (oʻzgartirilmaydi)
+  │  scripts/clean.py      1-bosqich: imlo, belgilar, takrorlar   (data/manual_fixes.tsv)
+data/interim/lemmas_clean.tsv
+  │  scripts/curate.py     2-bosqich: lingvistik qoidalar          (data/curation/closed_classes.tsv)
+data/interim/lemmas_curated.tsv
+  │  scripts/enrich.py     3-bosqich: UPOS, kirill, atoqli ot, soha (data/curation/upos_overrides.tsv)
+data/processed/lemmas.tsv  +  exports/lemmas.csv, exports/lemmas.jsonl
+```
+
+Boshqa papkalar:
+- `reports/` — har bir bosqich statistikasi (`*_summary.md`) va oʻzgarishlar jurnali (`*_log.tsv`);
+- `review/` — tilshunos koʻrib chiqishi kerak boʻlgan yozuvlar;
+- `paper/dtai2024/` — maqola kodi va asl maʼlumotlari;
+- `huggingface/README.md` — Hugging Face Datasets uchun dataset card.
+
+Bazani qayta yaratish va tekshirish:
 
 ```bash
-python scripts/build.py      # faqat standart kutubxona kerak
+python scripts/build.py      # faqat Python standart kutubxonasi kerak
 python -m pytest -q tests
 ```
 
 ## Hissa qoʻshish
 
-Asl fayl (`data/raw/`) va tozalangan fayl (`data/processed/`) qoʻlda tahrirlanmaydi. Tuzatish kiritish tartibi:
+`data/processed/`, `data/interim/` va `exports/` papkalaridagi fayllar qoʻlda tahrirlanmaydi, ular skriptlar tomonidan yaratiladi. Tuzatish kiritish tartibi:
 
-1. Tuzatishni kiriting:
-   - yozuvning imlosi yoki belgilari xato boʻlsa — `data/manual_fixes.tsv` (`replace`, `review` yoki `drop`);
-   - yordamchi soʻz turkumi xato boʻlsa — `data/curation/closed_classes.tsv` (`set` yoki `drop`);
-   - umumiy qoida kerak boʻlsa — `scripts/clean.py` yoki `scripts/curate.py`.
+1. Tuzatishni tegishli joyga kiriting:
+   - imlo yoki belgi xatosi — `data/manual_fixes.tsv` (`replace`, `review`, `drop`);
+   - yordamchi soʻz turkumi — `data/curation/closed_classes.tsv` (`set`, `drop`);
+   - UPOS tegi — `data/curation/upos_overrides.tsv`;
+   - umumiy qoida — `scripts/` papkasidagi tegishli skript.
 2. `python scripts/build.py` ni ishga tushiring.
-3. Barcha fayllarni commit qilib, Pull Request oching. CI bazani avtomatik tekshiradi.
+3. Barcha oʻzgargan fayllarni commit qilib, Pull Request oching. CI bazani avtomatik tekshiradi.
 
-`review/` papkasida tilshunos koʻrib chiqishi kerak boʻlgan yozuvlar turibdi.
+## Hugging Face'ga yuklash
+
+`exports/lemmas.csv`, `exports/lemmas.jsonl` va `huggingface/README.md` fayllarini yangi dataset repozitoriysiga yuklang. Dataset card README sifatida yuklanadi.
 
 ## Iqtibos
 
@@ -124,13 +146,18 @@ Bu bazadan foydalansangiz, iltimos, quyidagi maqolaga havola bering:
 
 ## English summary
 
-A lexicon of **62,381 unique Uzbek lemmas** with part-of-speech tags, stored as **64,074 (lemma, POS) pairs**; a lemma with several POS tags gets one row per tag. Use `data/processed/lemmas.tsv`, a UTF-8 TSV file with four columns:
+A lexicon of **62,381 Uzbek lemmas** in **64,077 (lemma, POS) rows**. A lemma with several parts of speech has one row per POS. Use `data/processed/lemmas.tsv` (UTF-8 TSV), or `exports/lemmas.csv` / `exports/lemmas.jsonl`.
 
-- `lemma`: official orthography, with U+02BB for oʻ/gʻ and U+02BC for the apostrophe-like tutuq belgisi;
-- `lemma_ascii`: the same form written with a plain ASCII `'`;
+Each row contains:
+- `lemma`: official Latin orthography (U+02BB in oʻ/gʻ, U+02BC for the apostrophe-like tutuq belgisi);
+- `lemma_ascii`: the same form with a plain ASCII `'`;
+- `lemma_cyrillic`: Cyrillic, transliterated automatically;
 - `pos`: one of the 12 traditional Uzbek POS tags;
-- `in_wordlist`: `1` if the lemma appears in the paper's word list (`paper/dtai2024/uzbek_words.csv`), otherwise `0`. Most `0` entries are proper nouns.
+- `upos`: the Universal Dependencies UPOS tag;
+- `is_proper`: `1` if a rule detected a proper noun (high precision, incomplete recall);
+- `in_wordlist`: `1` if the lemma appears in the source paper's word list;
+- `domain`: subject-domain labels.
 
-`python scripts/build.py` regenerates the lexicon from the untouched original in `data/raw/` in two steps. `scripts/clean.py` fixes orthography and character errors; `scripts/curate.py` applies linguistic rules: it removes verb stems and inflected forms, corrects POS tags against the word list, and applies a curated list of closed-class words. Every change is logged in `reports/`, and entries that need a linguist's decision are listed in `review/`. The code and data of the DTAI-2024 paper are in `paper/dtai2024/`. Planned work is in [ROADMAP.md](ROADMAP.md).
+`python scripts/build.py` regenerates everything from the untouched original in `data/raw/`. The pipeline has three logged stages: cleaning, linguistic curation and enrichment. Entries that need a linguist's decision are listed in `review/`. A Hugging Face dataset card is in `huggingface/README.md`.
 
-License: data under [CC BY 4.0](LICENSE-DATA.md), code under [MIT](LICENSE).
+Licenses: data under [CC BY 4.0](LICENSE-DATA.md), code under [MIT](LICENSE). The code and data of the DTAI-2024 paper are in `paper/dtai2024/`. Planned work is in [ROADMAP.md](ROADMAP.md).

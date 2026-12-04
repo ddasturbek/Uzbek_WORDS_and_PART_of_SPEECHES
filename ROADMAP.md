@@ -22,7 +22,7 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
   - **R2.** 29 ta `-mok` xatosi oʻchirildi, toʻgʻri shakli bazada bor;
   - **R3.** 20 ta `-lar` koʻplik shakli oʻchirildi;
   - **R4.** 93 ta 1–2 harfli shovqin yozuv oʻchirildi;
-  - **R5.** 5 456 ta lemmaning turkumi maqoladagi soʻzlar roʻyxati asosida tuzatildi: ortiqcha `ot` tegi olib tashlandi, yetishmayotgan teglar qoʻshildi (sifat 1 423 → 5 222).
+  - **R5.** 5 483 ta lemmaning turkumi maqoladagi soʻzlar roʻyxati asosida tuzatildi: ortiqcha `ot` tegi olib tashlandi, yetishmayotgan teglar qoʻshildi (sifat 1 423 → 5 222). 3-bosqichda roʻyxatdagi "Modal soʻzlar" belgisi ham hisobga olindi.
 - `data/curation/closed_classes.tsv` qoʻlda tuzildi: olmosh, son, bogʻlovchi, koʻmakchi, yuklama, undov va modal soʻzlar.
   - Yetishmagan soʻzlar qoʻshildi: `sen`, `qayer`, `qayoq`, `afsuski`.
   - Olmoshlarning kelishik shakllari (`menga`, `sening` …) oʻchirildi.
@@ -34,14 +34,19 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
 - `-lar` bilan tugagan 175 ta va `-moq` bilan tugagan, feʼl boʻlmagan 77 ta soʻz.
 - `closed_classes.tsv` dagi qarorlarni tilshunos bilan tasdiqlash.
 
-## 3-bosqich: format va moslik
+## ✅ 3-bosqich: format va moslik
 
-- Atoqli otlarni belgilash uchun `is_proper` ustuni qoʻshiladi (nomzodlar roʻyxati va qoʻlda tekshiruv asosida).
-- Maqoladagi soʻzlar roʻyxatidagi soha belgilari qoʻshiladi (botanika, tibbiyot …).
-- Universal Dependencies UPOS ustuni (`NOUN`, `VERB`, `ADJ` …) qoʻshiladi.
-- Teg nomlari imloga keltiriladi: `koʻmakchi`, `bogʻlovchi`.
-- Kirill yozuvidagi shakl qoʻshiladi (avtomatik transliteratsiya va tekshiruv).
-- CSV va JSON eksportlari, Hugging Face Datasets uchun dataset card.
+- `scripts/enrich.py` yozildi. Yakuniy jadvalga yangi ustunlar qoʻshildi:
+  - `lemma_cyrillic` — kirill shakli (62 014 lemma uchun; avtomatik transliteratsiya, testlar bilan tekshirilgan);
+  - `upos` — UD UPOS tegi. Ergashtiruvchi bogʻlovchilar `SCONJ`; `kerak`, `lozim`, `yoʻq` … UD Uzbek qoʻllanmasiga koʻra `AUX` (`data/curation/upos_overrides.tsv`);
+  - `is_proper` — 10 832 ta atoqli ot qoidalar asosida aniqlandi (yuqori aniqlik, toʻliq qamrov emas); ularning UPOS tegi `PROPN`;
+  - `domain` — soʻzlar roʻyxatidagi soha belgilari (1 868 lemma).
+- Teg nomlari rasmiy imloga keltirildi: `feʼl`, `koʻmakchi`, `bogʻlovchi`.
+- Eksportlar qoʻshildi: `exports/lemmas.csv`, `exports/lemmas.jsonl`. Hugging Face uchun dataset card: `huggingface/README.md`.
+
+**Ochiq qolgan ishlar:**
+- `is_proper=0` boʻlgan, soʻzlar roʻyxatida yoʻq ~17 000 lemma orasida hali belgilanmagan atoqli otlar bor. Ularni nomlar roʻyxati yoki qoʻlda tekshiruv bilan belgilash kerak.
+- Ruscha oʻzlashmalarning kirill shakli (`ц`, `ь`) uchun istisnolar roʻyxati kerak.
 
 ## 4-bosqich: modellar va baholash
 
@@ -52,4 +57,5 @@ Har bir bosqich alohida Pull Request sifatida bajariladi.
 ## 5-bosqich: hamjamiyat va reliz
 
 - `CONTRIBUTING.md`, issue shablonlari, `CITATION.cff`.
+- Datasetni Hugging Face'ga joylash.
 - v1.0 relizi va Zenodo orqali DOI olish.
