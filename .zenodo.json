@@ -1,0 +1,21 @@
+{
+  "title": "Uzbek Lemma and Part-of-Speech Lexicon",
+  "upload_type": "dataset",
+  "description": "<p>A lexicon of 62,381 Uzbek lemmas (64,077 lemma–POS rows) with traditional Uzbek part-of-speech tags, Universal Dependencies UPOS tags, official Latin, ASCII and Cyrillic spellings, proper-noun flags and subject-domain labels.</p><p>The lexicon is regenerated from the original data by a reproducible three-stage pipeline (cleaning, linguistic curation, enrichment), with every change logged. The repository also contains the code and data of the DTAI-2024 paper, a reproduction of its experiment and character n-gram POS classifiers.</p><p>O‘zbek tili lemmalari va so‘z turkumlari bazasi.</p>",
+  "creators": [
+    {"name": "Sharipov, Maksud", "affiliation": "Urgench State University"},
+    {"name": "Sobirov, Ogabek", "affiliation": "Urgench State University"},
+    {"name": "Matsalayev, Azizbek"}
+  ],
+  "license": "cc-by-4.0",
+  "language": "uzb",
+  "keywords": ["Uzbek", "lexicon", "part-of-speech", "lemmatization", "NLP", "low-resource languages"],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.researchgate.net/publication/393705981",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-conferencepaper"
+    }
+  ],
+  "version": "1.0.0"
+}

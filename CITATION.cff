@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: >-
+  Agar ushbu bazadan foydalansangiz, iltimos, quyidagi maqolaga havola bering.
+  If you use this lexicon, please cite the paper below.
+type: dataset
+title: "Uzbek Lemma and Part-of-Speech Lexicon"
+version: 1.0.0
+date-released: 2026-12-04
+license: CC-BY-4.0
+repository-code: "https://github.com/ddasturbek/uzbek-lemma-pos-lexicon"
+abstract: >-
+  A lexicon of 62,381 Uzbek lemmas with traditional part-of-speech tags,
+  Universal Dependencies UPOS tags, official Latin, ASCII and Cyrillic spellings,
+  proper-noun flags and subject-domain labels, built by a reproducible
+  cleaning and curation pipeline.
+keywords:
+  - Uzbek
+  - lexicon
+  - part-of-speech
+  - lemmatization
+  - natural language processing
+  - low-resource languages
+authors:
+  - family-names: Sharipov
+    given-names: Maksud
+    affiliation: Urgench State University
+  - family-names: Sobirov
+    given-names: Ogabek
+    affiliation: Urgench State University
+  - family-names: Matsalayev
+    given-names: Azizbek
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Creating a database of Uzbek words and part-of-speeches using machine
+    learning methods, and lemmatization
+  authors:
+    - family-names: Sharipov
+      given-names: Maksud
+    - family-names: Sobirov
+      given-names: Ogabek
+    - family-names: Matsalayev
+      given-names: Azizbek
+  collection-title: >-
+    Digital Transformation and Artificial Intelligence: Problems, Innovations
+    and Trends (DTAI-2024), 1st International Scientific-Practical Conference
+  conference:
+    name: DTAI-2024
+    city: Tashkent
+    country: UZ
+    date-start: 2024-09-11
+    date-end: 2024-09-11
+  start: 291
+  end: 294
+  year: 2024
+  month: 9
+  url: "https://www.researchgate.net/publication/393705981"
