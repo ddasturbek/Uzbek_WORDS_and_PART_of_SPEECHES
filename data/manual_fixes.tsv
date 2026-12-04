@@ -1,0 +1,26 @@
+raw_lemma	action	value	note
+ko�proq	replace	ko'proq	buzilgan belgi (U+FFFD) -> o'
+sun�iy	replace	sun'iy	buzilgan belgi (U+FFFD) -> tutuq belgisi
+aravakash(yigit)	replace	aravakash	qavs ichidagi izoh olib tashlandi
+rishva(t)xo'rlik	replace	rishvatxo'rlik	qavs ichidagi harf so'zga qo'shildi
+chirch1q	replace	chirchiq	1 -> i
+yangiyo'1	replace	yangiyo'l	1 -> l
+jumboq1	replace	jumboq	oxiridagi omonim raqami olib tashlandi
+oylik1	replace	oylik	oxiridagi omonim raqami olib tashlandi
+postanovka1	replace	postanovka	oxiridagi omonim raqami olib tashlandi
+tuzilma1	replace	tuzilma	oxiridagi omonim raqami olib tashlandi
+javog'1	drop		raqam harfmi yoki omonim raqamimi, aniq emas — muallif qarori bilan o'chirildi
+ora11	drop		raqamlar o'rnida qaysi harflar turgani aniq emas — muallif qarori bilan o'chirildi
+yetimtog1	drop		1 = l (yetimtol) yoki ' (yetimtog') bo'lishi mumkin — muallif qarori bilan o'chirildi
+ideologq.mafkurachi.	replace	ideolog|mafkurachi	ikki so'z bitta qatorga yopishib qolgan
+qizk.etgan	drop		so'zning asl shakli aniq emas — muallif qarori bilan o'chirildi
+sarfiyat[a.	replace	sarfiyat	ortiqcha belgilar olib tashlandi
+oqqapchig*ay	replace	oqqapchig'ay	* -> '
+ullubog*	replace	ullubog'	* -> '
+hayqir tirmoq	replace	hayqirtirmoq	ortiqcha bo'sh joy
+hayrat lanmoq	replace	hayratlanmoq	ortiqcha bo'sh joy
+so'limoq va so'lmoq	replace	so'limoq|so'lmoq	ikki variant ikki qatorga ajratildi
+ig'ali johillashmoq	drop		so'z birikmasi aniq emas — muallif qarori bilan o'chirildi
+fikr-	drop		chiziqcha bilan tugagan, so'z to'liq emas — muallif qarori bilan o'chirildi
+noz-	drop		chiziqcha bilan tugagan, so'z to'liq emas — muallif qarori bilan o'chirildi
+kattaqoërgëon	replace	kattaqo'rg'on	ë belgisi ' o'rnida yozilgan (kodlash xatosi)

@@ -1,0 +1,197 @@
+lemma	action	pos	note
+men	set	olmosh	kishilik olmoshi
+sen	set	olmosh	kishilik olmoshi (bazada yo'q edi)
+u	set	olmosh	kishilik / ko'rsatish olmoshi
+biz	set	olmosh	kishilik olmoshi
+siz	set	olmosh	kishilik olmoshi
+ular	set	olmosh	kishilik olmoshi
+bu	set	olmosh	ko'rsatish olmoshi
+shu	set	olmosh	ko'rsatish olmoshi
+o'sha	set	olmosh	ko'rsatish olmoshi
+ushbu	set	olmosh	ko'rsatish olmoshi
+anavi	set	olmosh	ko'rsatish olmoshi
+manavi	set	olmosh	ko'rsatish olmoshi
+ana	set	olmosh|yuklama	ko'rsatish olmoshi / ko'rsatish yuklamasi
+mana	set	olmosh|yuklama	ko'rsatish olmoshi / ko'rsatish yuklamasi
+o'z	set	olmosh	o'zlik olmoshi
+kim	set	olmosh	so'roq olmoshi
+nima	set	olmosh	so'roq olmoshi
+qaysi	set	olmosh	so'roq olmoshi
+qanday	set	olmosh	so'roq olmoshi
+qanaqa	set	olmosh	so'roq olmoshi
+qancha	set	olmosh|ravish	so'roq olmoshi
+necha	set	olmosh	so'roq olmoshi
+nechta	set	olmosh	so'roq olmoshi
+nechanchi	set	olmosh	so'roq olmoshi
+qayer	set	olmosh	so'roq olmoshi (bazada yo'q edi)
+qayoq	set	olmosh	so'roq olmoshi (bazada yo'q edi)
+qay	set	olmosh	so'roq olmoshi
+qachon	set	olmosh	so'roq olmoshi
+nega	set	olmosh	so'roq olmoshi
+nimaga	set	olmosh	so'roq olmoshi (leksikalashgan shakl)
+qani	set	olmosh|undov	so'roq olmoshi / undash ma'nosi
+hamma	set	olmosh	jamlovchi olmosh
+barcha	set	olmosh	jamlovchi olmosh
+bari	set	olmosh	jamlovchi olmosh
+har	set	olmosh	belgilash olmoshi
+hech	set	olmosh|yuklama	bo'lishsizlik olmoshi tarkibi / yuklama
+allakim	set	olmosh	gumon olmoshi
+allanima	set	olmosh	gumon olmoshi
+kimdir	set	olmosh	gumon olmoshi
+nimadir	set	olmosh	gumon olmoshi
+qaysidir	set	olmosh	gumon olmoshi
+qandaydir	set	olmosh	gumon olmoshi
+qanchadir	set	olmosh	gumon olmoshi
+bunday	set	olmosh|ravish	ko'rsatish olmoshi
+shunday	set	olmosh|ravish	ko'rsatish olmoshi
+unday	set	olmosh	ko'rsatish olmoshi
+o'shanday	set	olmosh	ko'rsatish olmoshi
+bunaqa	set	olmosh	ko'rsatish olmoshi
+shunaqa	set	olmosh	ko'rsatish olmoshi
+bundan	drop		olmoshning kelishik shakli (lemma: bu)
+bunga	drop		olmoshning kelishik shakli (lemma: bu)
+shundan	drop		olmoshning kelishik shakli (lemma: shu)
+shunga	drop		olmoshning kelishik shakli (lemma: shu)
+mendan	drop		olmoshning kelishik shakli (lemma: men)
+menga	drop		olmoshning kelishik shakli (lemma: men)
+mening	drop		olmoshning kelishik shakli (lemma: men)
+menikiga	drop		olmoshning shakli (lemma: men)
+sendan	drop		olmoshning kelishik shakli (lemma: sen)
+senga	drop		olmoshning kelishik shakli (lemma: sen)
+sening	drop		olmoshning kelishik shakli (lemma: sen)
+senikiga	drop		olmoshning shakli (lemma: sen)
+sizdan	drop		olmoshning kelishik shakli (lemma: siz)
+sizga	drop		olmoshning kelishik shakli (lemma: siz)
+sizning	drop		olmoshning kelishik shakli (lemma: siz)
+siznikiga	drop		olmoshning shakli (lemma: siz)
+undan	drop		olmoshning kelishik shakli (lemma: u)
+unga	drop		olmoshning kelishik shakli (lemma: u)
+uning	drop		olmoshning kelishik shakli (lemma: u)
+unikiga	drop		olmoshning shakli (lemma: u)
+ulardan	drop		olmoshning kelishik shakli (lemma: ular)
+ularga	drop		olmoshning kelishik shakli (lemma: ular)
+ularning	drop		olmoshning kelishik shakli (lemma: ular)
+ularnikiga	drop		olmoshning shakli (lemma: ular)
+kimdadir	drop		olmoshning kelishik shakli (lemma: kimdir)
+nimadadir	drop		olmoshning kelishik shakli (lemma: nimadir)
+qaysidadir	drop		olmoshning kelishik shakli (lemma: qaysidir)
+qayerdadir	drop		olmoshning kelishik shakli (lemma: qayerdir)
+qayoqqadir	drop		olmoshning kelishik shakli (lemma: qayoq)
+qayga	drop		olmoshning kelishik shakli (lemma: qay)
+nol	set	son|ot	sanoq son
+bir	set	son	sanoq son
+ikki	set	son	sanoq son
+uch	set	son|ot	sanoq son; ot: "uchi" (narsaning uchi)
+to'rt	set	son	sanoq son
+besh	set	son	sanoq son
+olti	set	son	sanoq son
+yetti	set	son	sanoq son
+sakkiz	set	son	sanoq son
+to'qqiz	set	son	sanoq son
+o'n	set	son	sanoq son
+yigirma	set	son	sanoq son
+o'ttiz	set	son	sanoq son
+qirq	set	son|ot	sanoq son; ot: marhum uchun o'tkaziladigan qirq
+ellik	set	son	sanoq son
+oltmish	set	son	sanoq son
+yetmish	set	son	sanoq son
+sakson	set	son	sanoq son
+to'qson	set	son	sanoq son
+yuz	set	son|ot	sanoq son; ot: odam yuzi
+ming	set	son	sanoq son
+million	set	son	sanoq son
+milliard	set	son	sanoq son
+trillion	set	son	sanoq son
+birinchi	set	son	tartib son
+ikkinchi	set	son	tartib son
+ikkala	set	son	jamlovchi son
+uchala	set	son	jamlovchi son
+yarim	set	son	kasr son
+chorak	set	son|ot	kasr son
+va	set	boglovchi	biriktiruv bog'lovchisi
+hamda	set	boglovchi	biriktiruv bog'lovchisi
+ham	set	boglovchi|yuklama	bog'lovchi / yuklama
+bilan	set	komakchi|boglovchi	ko'makchi / bog'lovchi
+lekin	set	boglovchi	zidlov bog'lovchisi
+ammo	set	boglovchi	zidlov bog'lovchisi
+biroq	set	boglovchi	zidlov bog'lovchisi
+balki	set	boglovchi|modal	bog'lovchi / modal so'z
+yoki	set	boglovchi	ayiruv bog'lovchisi
+yoxud	set	boglovchi	ayiruv bog'lovchisi
+yo	set	boglovchi	ayiruv bog'lovchisi
+goh	set	boglovchi	ayiruv bog'lovchisi
+dam	set	boglovchi|ot	ayiruv bog'lovchisi; ot: nafas, dam olish
+xoh	set	boglovchi	ayiruv bog'lovchisi
+na	set	boglovchi|yuklama	inkor bog'lovchisi / yuklama
+chunki	set	boglovchi	ergashtiruvchi bog'lovchi
+agar	set	boglovchi	ergashtiruvchi bog'lovchi
+garchi	set	boglovchi	ergashtiruvchi bog'lovchi
+toki	set	boglovchi	ergashtiruvchi bog'lovchi
+holbuki	set	boglovchi	ergashtiruvchi bog'lovchi
+vaholanki	set	boglovchi	ergashtiruvchi bog'lovchi
+zero	set	boglovchi	ergashtiruvchi bog'lovchi
+modomiki	set	boglovchi	ergashtiruvchi bog'lovchi
+basharti	set	boglovchi	ergashtiruvchi bog'lovchi
+mabodo	set	boglovchi	ergashtiruvchi bog'lovchi
+negaki	set	boglovchi	ergashtiruvchi bog'lovchi
+ki	set	boglovchi	ergashtiruvchi bog'lovchi
+ya'ni	set	boglovchi	izohlovchi bog'lovchi
+go'yo	set	boglovchi|yuklama	bog'lovchi / yuklama
+uchun	set	komakchi	ko'makchi
+kabi	set	komakchi	ko'makchi
+singari	set	komakchi	ko'makchi
+sari	set	komakchi	ko'makchi
+sayin	set	komakchi	ko'makchi
+orqali	set	komakchi	ko'makchi
+bo'yicha	set	komakchi	ko'makchi
+bo'ylab	set	komakchi	ko'makchi
+ko'ra	set	komakchi	ko'makchi
+qarab	set	komakchi	ko'makchi
+qaramay	set	komakchi	ko'makchi
+buyon	set	komakchi	ko'makchi
+yarasha	set	komakchi	ko'makchi
+doir	set	komakchi	ko'makchi
+oid	set	komakchi	ko'makchi
+tufayli	set	komakchi	ko'makchi
+sababli	set	komakchi	ko'makchi
+binoan	set	komakchi	ko'makchi
+ichra	set	komakchi	ko'makchi
+uzra	set	komakchi	ko'makchi
+qadar	set	komakchi	ko'makchi
+tomon	set	komakchi|ot	ko'makchi; ot: taraf
+beri	set	komakchi|ravish	ko'makchi / ravish
+keyin	set	komakchi|ravish	ko'makchi / ravish
+so'ng	set	komakchi|ravish	ko'makchi / ravish
+avval	set	komakchi|ravish	ko'makchi / ravish
+oldin	set	komakchi|ravish	ko'makchi / ravish
+ilgari	set	komakchi|ravish	ko'makchi / ravish
+qarshi	set	komakchi|sifat	ko'makchi / sifat
+faqat	set	yuklama	ayiruv-chegaralov yuklamasi
+gina	set	yuklama	ayiruv-chegaralov yuklamasi
+xuddi	set	yuklama	o'xshatish yuklamasi
+hatto	set	yuklama	kuchaytiruv yuklamasi
+hattoki	set	yuklama	kuchaytiruv yuklamasi
+axir	set	yuklama	kuchaytiruv yuklamasi
+nahotki	set	yuklama	so'roq-taajjub yuklamasi
+naq	set	yuklama	kuchaytiruv yuklamasi
+aynan	set	yuklama	ta'kid yuklamasi
+oh	set	undov	his-hayajon undovi
+voy	set	undov	his-hayajon undovi
+eh	set	undov	his-hayajon undovi
+ura	set	undov	his-hayajon undovi
+ofarin	set	undov	his-hayajon undovi
+balli	set	undov	his-hayajon undovi
+hoy	set	undov	buyruq-xitob undovi
+ey	set	undov	buyruq-xitob undovi
+obbo	set	undov	his-hayajon undovi
+albatta	set	modal	modal so'z
+aftidan	set	modal	modal so'z
+chamasi	set	modal	modal so'z
+shekilli	set	modal	modal so'z
+darhaqiqat	set	modal	modal so'z
+haqiqatan	set	modal	modal so'z
+demak	set	modal	modal so'z
+xullas	set	modal	modal so'z
+masalan	set	modal	modal so'z
+afsuski	set	modal	modal so'z (bazada yo'q edi)
+mayli	set	modal	modal so'z
