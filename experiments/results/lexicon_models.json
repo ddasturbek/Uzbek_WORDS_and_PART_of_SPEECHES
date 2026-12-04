@@ -1,0 +1,381 @@
+{
+  "data": {
+    "source": "data/processed/lemmas.tsv (is_proper=0)",
+    "single_pos_lemmas": 49875,
+    "multi_pos_lemmas": 1674,
+    "label_distribution": {
+      "ot": 36576,
+      "feʼl": 8230,
+      "sifat": 3993,
+      "ravish": 489,
+      "taqlid": 199,
+      "olmosh": 94,
+      "son": 87,
+      "undov": 73,
+      "koʻmakchi": 43,
+      "bogʻlovchi": 39,
+      "modal": 38,
+      "yuklama": 14
+    },
+    "cv": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)"
+  },
+  "results": {
+    "Majority baseline": {
+      "accuracy": {
+        "mean": 0.7333,
+        "std": 0.0
+      },
+      "macro_f1": {
+        "mean": 0.0705,
+        "std": 0.0
+      },
+      "weighted_f1": {
+        "mean": 0.6205,
+        "std": 0.0
+      },
+      "seconds": 0.2
+    },
+    "Suffix rules": {
+      "accuracy": {
+        "mean": 0.8736,
+        "std": 0.0021
+      },
+      "macro_f1": {
+        "mean": 0.2241,
+        "std": 0.0042
+      },
+      "weighted_f1": {
+        "mean": 0.8784,
+        "std": 0.0018
+      },
+      "seconds": 0.3
+    },
+    "Char n-gram + Naive Bayes": {
+      "accuracy": {
+        "mean": 0.8949,
+        "std": 0.0006
+      },
+      "macro_f1": {
+        "mean": 0.2405,
+        "std": 0.0155
+      },
+      "weighted_f1": {
+        "mean": 0.8775,
+        "std": 0.0011
+      },
+      "seconds": 6.0
+    },
+    "Char n-gram + Logistic Regression": {
+      "accuracy": {
+        "mean": 0.9237,
+        "std": 0.0016
+      },
+      "macro_f1": {
+        "mean": 0.3769,
+        "std": 0.0183
+      },
+      "weighted_f1": {
+        "mean": 0.9142,
+        "std": 0.0018
+      },
+      "seconds": 95.6
+    },
+    "Char n-gram + Logistic Regression (balanced)": {
+      "accuracy": {
+        "mean": 0.8954,
+        "std": 0.0037
+      },
+      "macro_f1": {
+        "mean": 0.4495,
+        "std": 0.0341
+      },
+      "weighted_f1": {
+        "mean": 0.9032,
+        "std": 0.003
+      },
+      "seconds": 80.1
+    },
+    "Char n-gram + Linear SVM": {
+      "accuracy": {
+        "mean": 0.9256,
+        "std": 0.0012
+      },
+      "macro_f1": {
+        "mean": 0.3493,
+        "std": 0.0084
+      },
+      "weighted_f1": {
+        "mean": 0.9137,
+        "std": 0.0014
+      },
+      "seconds": 11.2
+    }
+  },
+  "best_model": "Char n-gram + Logistic Regression (balanced)",
+  "best_per_class": {
+    "bogʻlovchi": {
+      "precision": 0.1228,
+      "recall": 0.1795,
+      "f1-score": 0.1458,
+      "support": 39.0
+    },
+    "feʼl": {
+      "precision": 0.9937,
+      "recall": 0.9994,
+      "f1-score": 0.9965,
+      "support": 8230.0
+    },
+    "koʻmakchi": {
+      "precision": 0.0843,
+      "recall": 0.1628,
+      "f1-score": 0.1111,
+      "support": 43.0
+    },
+    "modal": {
+      "precision": 0.1833,
+      "recall": 0.2895,
+      "f1-score": 0.2245,
+      "support": 38.0
+    },
+    "olmosh": {
+      "precision": 0.4043,
+      "recall": 0.6064,
+      "f1-score": 0.4851,
+      "support": 94.0
+    },
+    "ot": {
+      "precision": 0.9574,
+      "recall": 0.906,
+      "f1-score": 0.931,
+      "support": 36576.0
+    },
+    "ravish": {
+      "precision": 0.3241,
+      "recall": 0.5276,
+      "f1-score": 0.4016,
+      "support": 489.0
+    },
+    "sifat": {
+      "precision": 0.5183,
+      "recall": 0.6839,
+      "f1-score": 0.5897,
+      "support": 3993.0
+    },
+    "son": {
+      "precision": 0.3396,
+      "recall": 0.6207,
+      "f1-score": 0.439,
+      "support": 87.0
+    },
+    "taqlid": {
+      "precision": 0.4879,
+      "recall": 0.7085,
+      "f1-score": 0.5779,
+      "support": 199.0
+    },
+    "undov": {
+      "precision": 0.2613,
+      "recall": 0.3973,
+      "f1-score": 0.3152,
+      "support": 73.0
+    },
+    "yuklama": {
+      "precision": 0.1579,
+      "recall": 0.2143,
+      "f1-score": 0.1818,
+      "support": 14.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "ot",
+      "feʼl",
+      "sifat",
+      "ravish",
+      "taqlid",
+      "olmosh",
+      "son",
+      "undov",
+      "koʻmakchi",
+      "bogʻlovchi",
+      "modal",
+      "yuklama"
+    ],
+    "matrix": [
+      [
+        33138,
+        43,
+        2452,
+        429,
+        112,
+        72,
+        97,
+        75,
+        66,
+        37,
+        40,
+        15
+      ],
+      [
+        5,
+        8225,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1134,
+        8,
+        2731,
+        81,
+        16,
+        2,
+        3,
+        4,
+        4,
+        4,
+        5,
+        1
+      ],
+      [
+        141,
+        0,
+        57,
+        258,
+        13,
+        6,
+        4,
+        0,
+        2,
+        4,
+        4,
+        0
+      ],
+      [
+        40,
+        1,
+        8,
+        7,
+        141,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        23,
+        0,
+        4,
+        4,
+        0,
+        57,
+        1,
+        0,
+        2,
+        3,
+        0,
+        0
+      ],
+      [
+        26,
+        0,
+        1,
+        5,
+        0,
+        1,
+        54,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        5,
+        2,
+        7,
+        0,
+        0,
+        29,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        24,
+        0,
+        4,
+        6,
+        0,
+        1,
+        0,
+        0,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        24,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        7,
+        0,
+        0
+      ],
+      [
+        20,
+        0,
+        5,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0
+      ],
+      [
+        9,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3
+      ]
+    ]
+  },
+  "multi_pos_any_match_accuracy": 0.8662,
+  "environment": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3"
+  }
+}
