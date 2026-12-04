@@ -3,7 +3,7 @@
 
 Kirish:  data/raw/lemmas_and_poses.tsv   (asl fayl, o'zgartirilmaydi)
          data/manual_fixes.tsv           (qo'lda tasdiqlangan tuzatishlar)
-Chiqish: data/processed/lemmas.tsv       (tozalangan baza)
+Chiqish: data/interim/lemmas_clean.tsv   (tozalangan baza; 2-bosqich scripts/curate.py uchun kirish)
          reports/cleaning_log.tsv        (har bir o'zgarish: qator, qoida, avval, keyin)
          reports/cleaning_summary.md     (umumiy statistika)
          review/needs_review.tsv         (ko'rib chiqish uchun belgilangan yozuvlar)
@@ -231,12 +231,12 @@ def clean(rows, fixes):
 
 
 def write_outputs(unique, dups, review, dropped, rows, out_root: Path) -> dict:
-    (out_root / "data/processed").mkdir(parents=True, exist_ok=True)
+    (out_root / "data/interim").mkdir(parents=True, exist_ok=True)
     (out_root / "reports").mkdir(parents=True, exist_ok=True)
     (out_root / "review").mkdir(parents=True, exist_ok=True)
 
     ordered = sorted(unique, key=lambda e: (to_ascii(e.lemma), e.lemma, e.pos))
-    with (out_root / "data/processed/lemmas.tsv").open("w", encoding="utf-8", newline="") as fh:
+    with (out_root / "data/interim/lemmas_clean.tsv").open("w", encoding="utf-8", newline="") as fh:
         fh.write("lemma\tlemma_ascii\tpos\n")
         for e in ordered:
             fh.write(f"{e.lemma}\t{to_ascii(e.lemma)}\t{e.pos}\n")
